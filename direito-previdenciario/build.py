@@ -110,7 +110,7 @@ def shell(title, body, base, active, extra_head=""):
 </head>
 <body>
 <header class="hud">
-  <a class="brand" href="{base}index.html" aria-label="Tech Lemonade, página inicial">
+  <a class="brand" href="https://techlemonade.org" target="_blank" rel="noopener noreferrer" aria-label="Tech Lemonade, abrir site em nova aba">
     <img class="logo l-dark" src="{base}assets/logo-escuro.png" alt="Tech Lemonade"><img class="logo l-light" src="{base}assets/logo-claro.png" alt="Tech Lemonade">
   </a>
   <span class="hud-title">{e(TITLE)} 🍋</span>
