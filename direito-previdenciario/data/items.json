@@ -288,5 +288,41 @@
   "id": "2797a3cf1f",
   "collected": "2026-12-10",
   "image": ""
+ },
+ {
+  "url": "https://www1.folha.uol.com.br/mercado/2026/12/pec-do-ajuste-fiscal-preve-que-inss-pode-deixar-de-pagar-atrasados-mesmo-apos-determinacao-da-justica-entenda.shtml",
+  "title": "PEC do ajuste fiscal prevê que INSS pode deixar de pagar atrasados mesmo após determinação da Justiça; entenda",
+  "summary": "Segundo a Folha, a PEC 26/2026 aprovada pelo Senado prevê reanálise administrativa quando documento ou fato determinante apresentado na Justiça não tiver sido submetido à administração. O texto ainda será votado na Câmara.",
+  "bullets": [
+   "A proposta prevê suspensão do processo para reanálise administrativa em até 60 dias nessa hipótese.",
+   "A reportagem aponta possível impacto sobre precatórios e requisições de pequeno valor e relata críticas do Instituto Brasileiro de Direito Previdenciário.",
+   "O Senado aprovou a proposta em 10 de dezembro; ela ainda depende de tramitação na Câmara."
+  ],
+  "why": "A proposta pode afetar processos de benefícios e o recebimento de valores atrasados, mas ainda não é norma promulgada.",
+  "category": "legislacao",
+  "source": "Folha de S.Paulo",
+  "published": "2026-12-10",
+  "impact": 4,
+  "id": "6bcb2dae76",
+  "collected": "2026-12-10",
+  "image": ""
+ },
+ {
+  "url": "https://www.migalhas.com.br/depeso/469253/stf-e-o-calculo-da-aposentadoria-da-pessoa-com-deficiencia",
+  "title": "STF e o cálculo da aposentadoria da pessoa com deficiência",
+  "summary": "Artigo no Migalhas analisa o Tema 1.497 do STF, que discute os critérios de cálculo da aposentadoria da pessoa com deficiência após a reforma da Previdência.",
+  "bullets": [
+   "O RE 1.597.638 teve repercussão geral reconhecida em novembro de 2026.",
+   "A controvérsia envolve usar a média dos 80% maiores salários de contribuição ou a regra geral que considera 100% dos salários.",
+   "O STF ainda deverá julgar o mérito; o artigo apresenta a interpretação defendida por seu autor."
+  ],
+  "why": "A definição poderá orientar casos que discutem o valor desses benefícios, mas o resultado ainda não foi decidido.",
+  "category": "jurisprudencia",
+  "source": "Migalhas",
+  "published": "2026-12-09",
+  "impact": 3,
+  "id": "84379b0191",
+  "collected": "2026-12-10",
+  "image": ""
  }
 ]
