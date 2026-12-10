@@ -232,5 +232,61 @@
   "collected": "2026-12-09",
   "image": "",
   "impact": 3
+ },
+ {
+  "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/pericia-medica-podera-ser-realizada-em-casa-ou-no-hospital-para-segurados-que-tiverem-dificuldade-de-locomocao",
+  "title": "Perícia médica poderá ser realizada em casa ou no hospital para segurados que tiverem dificuldade de locomoção",
+  "summary": "O Ministério da Previdência estabeleceu regras para atendimento pericial fora das agências, em casa ou no hospital, para pessoas com dificuldades de locomoção ou acessibilidade.",
+  "bullets": [
+   "A Portaria nº 1.678 institui a perícia externa, sujeita à avaliação de critérios por médico perito.",
+   "Não é preciso estar acamado ou internado para solicitar a modalidade; para atendimento em hospital, exige-se comprovação da internação.",
+   "O pedido pode ser apresentado pelo requerente ou representante legal com documentos que comprovem as limitações.",
+   "A negativa deve ser fundamentada e comunicada ao interessado."
+  ],
+  "why": "A medida oferece alternativa para pessoas que enfrentam dificuldades para chegar à agência e orienta a documentação do pedido.",
+  "category": "legislacao",
+  "source": "Ministério da Previdência Social",
+  "published": "2026-12-09",
+  "impact": 4,
+  "id": "981bd40b59",
+  "collected": "2026-12-10",
+  "image": ""
+ },
+ {
+  "url": "https://www.gov.br/inss/pt-br/inss-orienta-sobre-prova-de-vida-e-alerta-para-golpes",
+  "title": "INSS orienta sobre prova de vida e alerta para golpes",
+  "summary": "O INSS esclareceu como consultar a prova de vida e identificar mensagens falsas que usam ameaças de bloqueio do benefício.",
+  "bullets": [
+   "A ausência nas eleições, por si só, não cancela o benefício.",
+   "A comprovação é feita principalmente pelo cruzamento automático de dados governamentais.",
+   "O INSS informa que não envia links para solicitar a prova de vida nem pede senhas ou pagamentos para essa finalidade.",
+   "A situação pode ser consultada no Meu INSS ou pela Central 135."
+  ],
+  "why": "As orientações ajudam beneficiários e profissionais a verificar pendências e reconhecer tentativas de fraude.",
+  "category": "inss",
+  "source": "gov.br/inss",
+  "published": "2026-12-09",
+  "impact": 3,
+  "id": "22f1b70efb",
+  "collected": "2026-12-10",
+  "image": ""
+ },
+ {
+  "url": "https://www.gov.br/inss/pt-br/noticias/inss-inicia-teste-com-inteligencia-artificial-para-facilitar-uso-do-meu-inss",
+  "title": "INSS inicia teste com inteligência artificial para facilitar uso do Meu INSS",
+  "summary": "O INSS anunciou teste de inteligência artificial generativa na assistente virtual Helô para orientar usuários sobre benefícios e serviços.",
+  "bullets": [
+   "Os testes começam em 11 de dezembro com cerca de 70 mil usuários cadastrados na versão beta.",
+   "Será necessário atualizar o aplicativo para a versão beta mais recente.",
+   "A ferramenta terá caráter informativo e não analisará pedidos nem decidirá sobre concessões ou indeferimentos."
+  ],
+  "why": "O teste pode facilitar a orientação sobre serviços previdenciários, mas não substitui a análise dos requerimentos.",
+  "category": "inss",
+  "source": "gov.br/inss",
+  "published": "2026-12-09",
+  "impact": 2,
+  "id": "2797a3cf1f",
+  "collected": "2026-12-10",
+  "image": ""
  }
 ]
