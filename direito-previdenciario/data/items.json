@@ -324,5 +324,23 @@
   "id": "84379b0191",
   "collected": "2026-12-10",
   "image": ""
+ },
+ {
+  "id": "1cc3592bb9",
+  "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/mutirao-de-atendimentos-da-pericia-medica-federal-oferece-mais-de-7-mil-vagas-neste-fim-de-semana-12-e-13/",
+  "title": "Mutirão de atendimentos da Perícia Médica Federal oferece mais de 7 mil vagas neste fim de semana (12 e 13)",
+  "summary": "A Perícia Médica Federal realizará mutirão nos dias 12 e 13 de dezembro, com 7.522 vagas para perícias de benefícios por incapacidade e assistenciais.",
+  "bullets": [
+   "Os atendimentos abrangem 11 estados em quatro regiões e incluem perícias presenciais e conectadas.",
+   "Em dados extraídos em 10 de dezembro, 3.170 vagas estavam agendadas e 4.352 permaneciam disponíveis.",
+   "O agendamento deve ser feito pelo Meu INSS ou pela Central 135; a disponibilidade varia conforme a unidade."
+  ],
+  "why": "O mutirão oferece oportunidade de antecipar perícias, conforme a disponibilidade de cada localidade.",
+  "category": "inss",
+  "source": "Ministério da Previdência Social",
+  "published": "2026-12-10",
+  "collected": "2026-12-11",
+  "image": "",
+  "impact": 3
  }
 ]
