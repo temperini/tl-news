@@ -342,5 +342,77 @@
   "collected": "2026-12-11",
   "image": "",
   "impact": 3
+ },
+ {
+  "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos",
+  "title": "Congresso promulga emenda do ajuste, com gatilhos para corte de gastos",
+  "summary": "O Congresso promulgou a Emenda Constitucional 143, originada da PEC 26/2026, com medidas fiscais e programa permanente de combate a fraudes e pagamentos indevidos em benefícios.",
+  "bullets": [
+   "O Senado aprovou a proposta em 10 de dezembro e a Câmara concluiu a votação em 11 de dezembro.",
+   "A emenda prevê um programa permanente de combate a fraudes e pagamentos indevidos de benefícios sociais e previdenciários.",
+   "O texto cria mecanismos de revisão de precatórios antes de sua inclusão no orçamento da União."
+  ],
+  "why": "Atualiza a situação da PEC já acompanhada na edição anterior e exige atenção aos efeitos das novas regras sobre benefícios e precatórios.",
+  "category": "legislacao",
+  "source": "Agência Senado",
+  "published": "2026-12-11",
+  "impact": 4,
+  "id": "488aec7afe",
+  "collected": "2026-12-14",
+  "image": ""
+ },
+ {
+  "url": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/11122026-primeira-secao-vai-definir-se-incide-contribuicao-previdenciaria-patronal-no-rateio-do-fundeb-e-do-fundef.aspx",
+  "title": "Primeira Seção vai definir se incide contribuição previdenciária patronal no rateio do Fundeb e do Fundef",
+  "summary": "O STJ vai definir se incide contribuição previdenciária patronal sobre valores pagos a profissionais da educação básica no rateio ordinário do Fundeb e do Fundef.",
+  "bullets": [
+   "A questão será examinada no REsp 2.270.423, Tema 1.487, sob relatoria da ministra Regina Helena Costa.",
+   "O tribunal determinou a suspensão nacional dos processos sobre o tema; a instrução e a análise de pedidos de tutela provisória podem prosseguir.",
+   "O mérito da controvérsia ainda será definido pelo STJ."
+  ],
+  "why": "A futura definição poderá orientar a incidência da contribuição patronal e processos sobre o mesmo assunto em todo o país.",
+  "category": "jurisprudencia",
+  "source": "STJ",
+  "published": "2026-12-11",
+  "impact": 3,
+  "id": "92ad582081",
+  "collected": "2026-12-14",
+  "image": ""
+ },
+ {
+  "url": "https://www.camara.leg.br/noticias/1328563-comissao-aprova-ampliacao-da-isencao-do-ir-para-aposentados-e-pensionistas-a-partir-dos-70-anos",
+  "title": "Comissão aprova ampliação da isenção do IR para aposentados e pensionistas a partir dos 70 anos",
+  "summary": "Comissão da Câmara aprovou projeto que amplia, conforme a idade, a parcela isenta de imposto de renda para aposentados e pensionistas a partir dos 70 anos.",
+  "bullets": [
+   "O PL 1819/2026 prevê acréscimos à parcela isenta a cada cinco anos a partir dos 70 anos.",
+   "A proposta contempla rendimentos de aposentadoria, pensão, reserva remunerada ou reforma, nas hipóteses descritas no texto.",
+   "O projeto ainda será analisado pelas comissões de Finanças e Tributação e de Constituição e Justiça; ainda não é lei."
+  ],
+  "why": "A proposta pode afetar a tributação de rendimentos de pessoas aposentadas e pensionistas, caso seja aprovada.",
+  "category": "legislacao",
+  "source": "Agência Câmara",
+  "published": "2026-12-11",
+  "impact": 3,
+  "id": "cdd686c7f4",
+  "collected": "2026-12-14",
+  "image": ""
+ },
+ {
+  "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/mps-prorroga-consulta-publica-sobre-nova-metodologia-do-ntep",
+  "title": "MPS prorroga consulta pública sobre nova metodologia do NTEP",
+  "summary": "O Ministério da Previdência prorrogou até 11 de janeiro de 2027 a consulta pública sobre a metodologia do Nexo Técnico Epidemiológico Previdenciário (NTEP).",
+  "bullets": [
+   "A participação ocorre pela plataforma Brasil Participativo.",
+   "O NTEP cruza dados de afastamentos para identificar possível associação entre doença ou lesão e atividade econômica do empregador.",
+   "O ministério busca atualizar a Lista C do Anexo II do Decreto nº 3.048/1999."
+  ],
+  "why": "A consulta permite apresentar contribuições sobre um instrumento usado na análise da relação entre adoecimento e trabalho.",
+  "category": "inss",
+  "source": "Ministério da Previdência Social",
+  "published": "2026-12-11",
+  "impact": 3,
+  "id": "c3959943be",
+  "collected": "2026-12-14",
+  "image": ""
  }
 ]
