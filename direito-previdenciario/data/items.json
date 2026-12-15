@@ -414,5 +414,59 @@
   "id": "c3959943be",
   "collected": "2026-12-14",
   "image": ""
+ },
+ {
+  "url": "https://www12.senado.leg.br/radio/1/noticia/2026/12/14/projeto-exclui-renda-de-cuidador-familiar-do-calculo-do-bpc",
+  "title": "Projeto exclui renda de cuidador familiar do cálculo do BPC",
+  "summary": "A Comissão de Direitos Humanos do Senado aprovou sugestão convertida em projeto de lei para excluir parte da renda de cuidador familiar no cálculo de acesso ao BPC.",
+  "bullets": [
+   "A proposta limita a exclusão da renda do trabalho a um salário mínimo.",
+   "O familiar deve exercer o cuidado de forma efetiva e frequente, segundo a Rádio Senado.",
+   "A sugestão SUG 26/2026 foi transformada em projeto de lei da comissão e ainda precisa tramitar."
+  ],
+  "why": "A medida poderá alterar a análise de renda familiar no BPC se for aprovada e entrar em vigor; ainda não é lei.",
+  "category": "legislacao",
+  "source": "Rádio Senado",
+  "published": "2026-12-14",
+  "impact": 3,
+  "id": "3ec521177d",
+  "collected": "2026-12-15",
+  "image": ""
+ },
+ {
+  "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/mutiroes-registram-mais-de-6-mil-atendimentos-nos-dias-12-e-13-de-dezembro",
+  "title": "Mutirões registram mais de 6 mil atendimentos nos dias 12 e 13 de dezembro",
+  "summary": "O Ministério da Previdência informou que os mutirões de 12 e 13 de dezembro realizaram mais de 6 mil atendimentos presenciais em parceria com o INSS.",
+  "bullets": [
+   "A mobilização ocorreu em 33 Agências da Previdência Social.",
+   "A ação envolveu a Perícia Médica Federal e o INSS.",
+   "O objetivo informado foi ampliar a oferta de serviços e dar andamento às demandas de avaliação médico-pericial."
+  ],
+  "why": "O balanço apresenta o resultado dos mutirões de perícia anunciados na edição anterior.",
+  "category": "inss",
+  "source": "Ministério da Previdência Social",
+  "published": "2026-12-14",
+  "impact": 2,
+  "id": "e8301a6d12",
+  "collected": "2026-12-15",
+  "image": ""
+ },
+ {
+  "url": "https://www.gov.br/inss/pt-br/noticias/reclamacoes-na-ouvidoria-do-inss-caem-32-entre-janeiro-e-setembro/",
+  "title": "Reclamações na Ouvidoria do INSS caem 32% entre janeiro e setembro",
+  "summary": "Segundo o INSS, as reclamações registradas em sua ouvidoria passaram de 39.686 em janeiro para 26.875 em setembro de 2026, queda de 32,3%.",
+  "bullets": [
+   "As queixas por demora na análise de requerimentos caíram de 14.482 para 2.882, conforme os dados divulgados.",
+   "As reclamações relacionadas ao BPC para pessoas com deficiência passaram de 3.942 em fevereiro para 401 em setembro.",
+   "A ouvidoria recebe manifestações pela plataforma Fala.BR."
+  ],
+  "why": "Os dados da ouvidoria oferecem um indicador de reclamações sobre os serviços; isoladamente, não medem toda a demanda ou a qualidade do atendimento.",
+  "category": "inss",
+  "source": "gov.br/inss",
+  "published": "2026-12-14",
+  "impact": 2,
+  "id": "541e790740",
+  "collected": "2026-12-15",
+  "image": ""
  }
 ]
