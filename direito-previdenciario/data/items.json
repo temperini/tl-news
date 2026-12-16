@@ -468,5 +468,23 @@
   "id": "541e790740",
   "collected": "2026-12-15",
   "image": ""
+ },
+ {
+  "id": "8aa5d7c6bd",
+  "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/previdencia-social-amplia-concessao-de-beneficios-em-48-e-reduz-tempo-medio-de-espera-para-21-dias",
+  "title": "Previdência Social amplia concessão de benefícios em 48% e reduz tempo médio de espera para 21 dias",
+  "summary": "Em balanço apresentado ao Conselho Nacional de Previdência Social, o Ministério informou crescimento de 48% na média mensal de concessões desde 2023 e tempo médio de decisão de 21 dias.",
+  "bullets": [
+   "O tempo médio para decidir pedidos era de 21 dias em 13 de dezembro, segundo o ministério.",
+   "A média mensal de concessões passou de 501 mil em 2023 para 741 mil entre janeiro e novembro de 2026.",
+   "O balanço informa ressarcimento de R$ 3,65 bilhões a 5,15 milhões de pessoas por descontos associativos indevidos."
+  ],
+  "why": "Os indicadores ajudam a acompanhar o atendimento e o ressarcimento de beneficiários; são dados do governo e a média não define o prazo de cada pedido.",
+  "category": "inss",
+  "source": "Ministério da Previdência Social",
+  "published": "2026-12-15",
+  "collected": "2026-12-16",
+  "image": "",
+  "impact": 3
  }
 ]
