@@ -486,5 +486,95 @@
   "collected": "2026-12-16",
   "image": "",
   "impact": 3
+ },
+ {
+  "url": "https://www12.senado.leg.br/noticias/materias/2026/12/16/aposentadoria-para-trabalhadora-rural-identificada-como-dona-de-casa-avanca",
+  "title": "Aposentadoria para trabalhadora rural identificada como dona de casa avança",
+  "summary": "A Comissão de Direitos Humanos do Senado aprovou projeto sobre a comprovação de atividade rural de mulheres para fins previdenciários.",
+  "bullets": [
+   "O PL 2.047/2023 prevê que registros como “do lar” não impeçam, por si só, o reconhecimento da condição de segurada especial.",
+   "O texto admite documentos da própria trabalhadora e, nas condições previstas, de familiares para comprovação.",
+   "O projeto segue para a Comissão de Assuntos Sociais e ainda não é lei."
+  ],
+  "why": "A proposta busca facilitar a comprovação do trabalho rural em pedidos de benefícios, incluindo aposentadoria.",
+  "category": "legislacao",
+  "source": "Agência Senado",
+  "impact": 4,
+  "id": "d932235365",
+  "published": "2026-12-16",
+  "collected": "2026-12-17",
+  "image": ""
+ },
+ {
+  "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/previdencia-social-tera-projeto-de-r-15-milhoes-para-desenvolvimento-de-solucoes-em-inteligencia-artificial",
+  "title": "Previdência Social terá projeto de R$ 15 milhões para desenvolvimento de soluções em inteligência artificial",
+  "summary": "O Ministério da Previdência e a Fundação CPQD desenvolverão o IAPREV para apoiar recursos administrativos e análise de dados de saúde e segurança do trabalho.",
+  "bullets": [
+   "O projeto prevê R$ 15 milhões do FNDCT, por meio da Finep, e duração de 24 meses.",
+   "Entre as ferramentas previstas estão apoio a minutas preliminares e análise de processos no Conselho de Recursos da Previdência Social.",
+   "O acordo veda decisões administrativas finais sem intervenção humana e prevê avaliações de segurança e privacidade."
+  ],
+  "why": "As ferramentas podem alterar o fluxo de análise dos recursos, mantendo a decisão final sob responsabilidade humana.",
+  "category": "inss",
+  "source": "Ministério da Previdência Social",
+  "impact": 3,
+  "id": "fd89f01c0d",
+  "published": "2026-12-16",
+  "collected": "2026-12-17",
+  "image": ""
+ },
+ {
+  "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/conselho-de-recursos-da-previdencia-social-bate-recorde-historico-e-analisa-quase-1-1-milhao-de-processos-em-2026",
+  "title": "Conselho de Recursos da Previdência Social bate recorde histórico e analisa quase 1,1 milhão de processos em 2026",
+  "summary": "Segundo o Ministério da Previdência, o CRPS analisou 1.098.725 recursos entre janeiro e novembro de 2026.",
+  "bullets": [
+   "O ministério informa que as pendências com mais de 180 dias passaram de 280.555 em 2024 para 31.545 em 2026.",
+   "O indicador de tempo de espera informado para 2026 foi de 155 dias, ante 365 dias em 2024.",
+   "A presidência do conselho projetou cerca de 1,2 milhão de análises até o fim do ano."
+  ],
+  "why": "O balanço permite acompanhar o andamento dos recursos administrativos; o tempo de cada processo varia conforme sua complexidade.",
+  "category": "inss",
+  "source": "Ministério da Previdência Social",
+  "impact": 3,
+  "id": "1cb8113c2e",
+  "published": "2026-12-16",
+  "collected": "2026-12-17",
+  "image": ""
+ },
+ {
+  "url": "https://www.oab.org.br/noticia/64986/oab-participa-de-reuniao-sobre-cumprimento-de-acordo-do-stf-para-concessao-de-beneficios-previdenciarios",
+  "title": "OAB participa de reunião sobre cumprimento de acordo do STF para concessão de benefícios previdenciários",
+  "summary": "A OAB relatou discussão sobre prazos, perícias e avaliações sociais no comitê que acompanha o acordo do STF sobre análise de benefícios pelo INSS.",
+  "bullets": [
+   "O acompanhamento envolve o Tema 1.066 do STF, relativo ao RE 1.171.152/SC.",
+   "A OAB apontou pendências antigas e dificuldades em benefícios por incapacidade e BPC.",
+   "Segundo a entidade, foram debatidos ajustes de relatórios e melhorias na apresentação de valores atrasados."
+  ],
+  "why": "A reunião evidencia gargalos que ainda afetam pedidos e o acompanhamento de prazos para benefícios.",
+  "category": "jurisprudencia",
+  "source": "OAB Nacional",
+  "impact": 3,
+  "id": "5524944c24",
+  "published": "2026-12-16",
+  "collected": "2026-12-17",
+  "image": ""
+ },
+ {
+  "url": "https://www.gov.br/inss/pt-br/assuntos/confira-o-funcionamento-das-agencias-do-inss-neste-fim-de-ano",
+  "title": "Confira o funcionamento das agências do INSS neste fim de ano",
+  "summary": "O INSS divulgou horários especiais de atendimento para o Natal e o Ano Novo, mantendo os serviços digitais do Meu INSS disponíveis.",
+  "bullets": [
+   "Não haverá atendimento presencial nas agências em 25 de dezembro e 1º de janeiro.",
+   "Nos dias 24 e 31 de dezembro, o expediente nas agências será reduzido até as 13h, segundo o INSS.",
+   "Nessas vésperas, a Central 135 terá atendimento humano das 7h às 18h; nos feriados haverá atendimento eletrônico."
+  ],
+  "why": "As informações ajudam a planejar atendimentos e evitar deslocamentos sem expediente.",
+  "category": "inss",
+  "source": "gov.br/inss",
+  "impact": 2,
+  "id": "9da4f46af3",
+  "published": "2026-12-16",
+  "collected": "2026-12-17",
+  "image": ""
  }
 ]
