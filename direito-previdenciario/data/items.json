@@ -576,5 +576,77 @@
   "published": "2026-12-16",
   "collected": "2026-12-17",
   "image": ""
+ },
+ {
+  "url": "https://www.lex.com.br/portaria-conjunta-inss-dirben-e-inss-crps-no-55-de-9-de-dezembro-de-2026/",
+  "title": "PORTARIA CONJUNTA INSS/DIRBEN e INSS/CRPS Nº 55, DE 9 DE DEZEMBRO DE 2026",
+  "summary": "A Portaria Conjunta nº 55 disciplina hipóteses excepcionais e procedimentos para dispensa do cumprimento de decisões recursais do Conselho de Recursos da Previdência Social.",
+  "bullets": [
+   "O texto foi publicado no Diário Oficial de 16 de dezembro, segundo a reprodução da Lex.",
+   "Em caso de benefício posterior incompatível, prevê comunicação ao interessado com comparativo de cálculos e prazo de 30 dias para opção.",
+   "A norma exige instrução e comunicação ao CRPS nas hipóteses especificadas e prevê situações em que a decisão deve ser cumprida."
+  ],
+  "why": "A norma orienta o tratamento de decisões de recursos e a comunicação com segurados em situações excepcionais.",
+  "category": "legislacao",
+  "source": "Lex Editora",
+  "impact": 4,
+  "id": "32e608563c",
+  "published": "2026-12-17",
+  "collected": "2026-12-18",
+  "image": ""
+ },
+ {
+  "url": "https://www.oab.org.br/noticia/64993/oab-amplia-acao-no-stf-contra-a-emenda-do-ajuste-fiscal-e-contesta-o-fim-do-foro-do-distrito-federal",
+  "title": "OAB amplia ação no STF contra a emenda do ajuste fiscal e contesta o fim do foro do Distrito Federal",
+  "summary": "A OAB aditou a ADI 8.074, que questiona a EC 143/2026, para contestar também a retirada do foro do Distrito Federal entre as opções em ações contra a União.",
+  "bullets": [
+   "A ação, ajuizada em 12 de dezembro, está sob relatoria do ministro André Mendonça.",
+   "O aditamento complementa os pedidos sobre precatórios e reitera a solicitação de análise cautelar dos dispositivos que afetam ações previdenciárias.",
+   "A entidade pede, entre outros pontos, a preservação da parte incontroversa de créditos caso seja mantido o incidente de conformidade."
+  ],
+  "why": "O andamento da ação pode afetar a tramitação de ações previdenciárias e o pagamento de precatórios; os pedidos ainda dependem de decisão judicial.",
+  "category": "jurisprudencia",
+  "source": "OAB Nacional",
+  "impact": 4,
+  "id": "c66d9bbde5",
+  "published": "2026-12-17",
+  "collected": "2026-12-18",
+  "image": ""
+ },
+ {
+  "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/cdh-aprova-garantia-de-atendimento-presencial-a-idosos-em-servicos-essenciais",
+  "title": "CDH aprova garantia de atendimento presencial a idosos em serviços essenciais",
+  "summary": "Comissão do Senado aprovou projeto para assegurar atendimento presencial e suporte humano a pessoas idosas em serviços essenciais, inclusive previdência social.",
+  "bullets": [
+   "O PL 1.159/2026 prevê apoio ao uso de canais digitais e medidas de acessibilidade.",
+   "O texto assegura ao usuário a escolha entre atendimento presencial, digital ou com suporte humano, conforme a proposta.",
+   "A matéria segue para a Câmara se não houver recurso para votação no Plenário do Senado; ainda não é lei."
+  ],
+  "why": "A proposta pode ampliar a proteção de pessoas que encontram dificuldades para acessar serviços previdenciários digitais.",
+  "category": "legislacao",
+  "source": "Agência Senado",
+  "impact": 3,
+  "id": "4b6dc19a61",
+  "published": "2026-12-17",
+  "collected": "2026-12-18",
+  "image": ""
+ },
+ {
+  "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/operacao-combate-fraude-previdenciarias-no-rio-grande-do-norte",
+  "title": "Operação combate fraudes previdenciárias no Rio Grande do Norte",
+  "summary": "A Força-Tarefa Previdenciária e a Polícia Federal deflagraram a Operação Orange para investigar reativações irregulares de benefícios com uso indevido de credenciais do INSS.",
+  "bullets": [
+   "Foram cumpridos oito mandados de busca e apreensão no Rio Grande do Norte e em São Paulo, segundo o ministério.",
+   "O órgão informou bloqueios que impediram o saque de mais de R$ 1 milhão em valores gerados pelas reativações investigadas.",
+   "A Polícia Federal solicitou o sequestro de cerca de R$ 13 milhões em movimentações financeiras suspeitas."
+  ],
+  "why": "O caso mostra a investigação de possível fraude em benefícios e o uso indevido de credenciais, sem antecipar conclusões judiciais.",
+  "category": "inss",
+  "source": "Ministério da Previdência Social",
+  "impact": 2,
+  "id": "174871617a",
+  "published": "2026-12-17",
+  "collected": "2026-12-18",
+  "image": ""
  }
 ]
