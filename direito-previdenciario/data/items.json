@@ -1,652 +1,706 @@
 [
- {
-  "id": "bc44d6d450",
-  "url": "https://previdenciarista.com/blog/tema-1-370-stj-conclui-que-prazo-para-revisao-de-aposentadoria-e-unico/",
-  "title": "STJ conclui Tema 1.370: prazo para revisar benefício é único, de dez anos",
-  "summary": "A Primeira Seção do STJ concluiu, por maioria, que o prazo para revisar o ato de concessão do benefício segue correndo mesmo quando o segurado pede a revisão ao INSS.",
-  "bullets": [
-   "Prazo de dez anos, contado do primeiro dia do mês seguinte ao recebimento da primeira prestação.",
-   "Afasta a tese do \"10 + 10\": o pedido administrativo não abre novo prazo para ação judicial.",
-   "A fonte é secundária. Confira o acórdão e a redação do tema no site do STJ antes de usar em peça."
-  ],
-  "why": "Muda a estratégia para revisões de benefícios concedidos há quase dez anos: o prazo não é renovado pelo requerimento ao INSS.",
-  "category": "jurisprudencia",
-  "source": "Previdenciarista",
-  "published": "2026-12-03",
-  "collected": "2026-12-09",
-  "image": "",
-  "impact": 4
- },
- {
-  "id": "242980eb03",
-  "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inss-divulga-calendario-de-pagamentos-para-2027",
-  "title": "INSS divulga calendário de pagamentos de 2027",
-  "summary": "Cronograma vale para mais de 42 milhões de benefícios pagos todos os meses, com datas separadas para quem recebe um salário mínimo e para quem ganha mais.",
-  "bullets": [
-   "Em janeiro, quem recebe até um salário mínimo tem depósitos de 25/01 a 05/02.",
-   "Segurados acima do piso recebem na primeira semana de fevereiro, segundo a matéria.",
-   "O reajuste de 2027 entra na folha de janeiro."
-  ],
-  "why": "Útil para orientar clientes sobre prazos de pagamento e atrasados do início do ano.",
-  "category": "inss",
-  "source": "Agência Brasil",
-  "published": "2026-12-08",
-  "collected": "2026-12-09",
-  "image": "https://imagens.ebc.com.br/VDkDOsSO5mpjQwq44QIieq07V_E=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/notas_50_20_10_05_02-1.jpg?itok=vPLZL4Fr",
-  "impact": 3
- },
- {
-  "id": "333e0af3cc",
-  "url": "https://www.gov.br/inss/pt-br/noticias/inss-2027-conheca-as-novas-regras-para-se-aposentar",
-  "title": "INSS 2027: conheça as novas regras para se aposentar",
-  "summary": "O INSS detalha as medidas de 2027 conforme o cronograma de transição previsto na Reforma da Previdência de 2019.",
-  "bullets": [
-   "Quem completar todos os requisitos de uma modalidade até 31/12/2026 tem direito adquirido.",
-   "Em 2027, a regra de transição dos homens chega ao limite de 65 anos.",
-   "Para as mulheres, a idade continua subindo até 62 anos, em 2031."
-  ],
-  "why": "Vence o prazo para garantir direito adquirido pelas regras vigentes em 2026.",
-  "category": "inss",
-  "source": "gov.br/inss",
-  "published": "2026-11-26",
-  "collected": "2026-12-09",
-  "image": "https://www.gov.br/inss/pt-br/noticias/inss-2027-conheca-as-novas-regras-para-se-aposentar/img_0397-jpg.jpeg/@@images/c933b464-b4b2-4cd2-8685-4ea75bdeb0de.jpeg",
-  "impact": 4
- },
- {
-  "id": "a0ede4bc90",
-  "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/previdencia-tera-ajustes-mas-sem-mudanca-na-idade-minima-diz-wolney",
-  "title": "Previdência terá ajustes, mas sem mudança na idade mínima, diz ministro",
-  "summary": "O ministro Wolney Queiroz afirmou que Lula determinou cuidado com os aposentados e que a Previdência passa por \"melhor momento\".",
-  "bullets": [
-   "É uma declaração do ministro, não uma medida aprovada.",
-   "Os serviços do INSS seguem em ajuste para ganhar eficiência.",
-   "Governo diz que não pretende aumentar a idade mínima no próximo mandato."
-  ],
-  "why": "Sinaliza o tom da agenda previdenciária para 2027, sem proposta formal.",
-  "category": "inss",
-  "source": "Agência Brasil",
-  "published": "2026-12-02",
-  "collected": "2026-12-09",
-  "image": "https://imagens.ebc.com.br/1L_06f9DulFN2XfAudTzM8wcTj4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/02/wolney-voz-do-brasil-mc_abr_02122026-6.jpg?itok=GAwwsmlA",
-  "impact": 3
- },
- {
-  "id": "aae4673738",
-  "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-bancos",
-  "title": "Pacote fiscal prevê aperto em limite de gastos e tributos a bancos",
-  "summary": "Governo estima economia de até R$ 78 bilhões em 2027 e R$ 297,8 bilhões até 2030, com foco declarado na fiscalização de pagamentos irregulares.",
-  "bullets": [
-   "Segundo a cobertura, não há plano de alterar regras de concessão nem reduzir valores de aposentadorias, pensões e BPC.",
-   "Mecanismos para conter o crescimento das despesas previdenciárias.",
-   "Acompanhar a tramitação das medidas no Congresso."
-  ],
-  "why": "Medidas de controle de gastos podem afetar benefícios assistenciais e fiscalização.",
-  "category": "fiscal",
-  "source": "Agência Brasil",
-  "published": "2026-12-07",
-  "collected": "2026-12-09",
-  "image": "https://imagens.ebc.com.br/YGZ2n1ueTfwP7sNadG63slfP9n0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/07/55695996654_725f42fce6_o.jpg?itok=hKCrxYfS",
-  "impact": 3
- },
- {
-  "id": "65f1d56ceb",
-  "url": "https://agenciagov.ebc.com.br/noticias/202612/fila-de-espera-do-inss-continua-zerada-afirma-ministro",
-  "title": "Fila de espera do INSS continua zerada, afirma ministro da Previdência",
-  "summary": "Perícias médicas, atendimentos e pedidos de aposentadoria estão dentro do prazo legal de 45 dias desde agosto, segundo o titular da pasta.",
-  "bullets": [
-   "Tempo médio de análise de 23 dias, segundo o ministro.",
-   "São dados do governo, sem verificação independente.",
-   "Prazo legal de resposta: 45 dias."
-  ],
-  "why": "Referência para cobrar o prazo legal em mandados de segurança por demora.",
-  "category": "inss",
-  "source": "Agência Gov",
-  "published": "2026-12-02",
-  "collected": "2026-12-09",
-  "image": "https://agenciagov.ebc.com.br/noticias/202612/fila-de-espera-do-inss-continua-zerada-afirma-ministro/@@download/image/pzzb2415.webp",
-  "impact": 2
- },
- {
-  "id": "3c62096cf6",
-  "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/eleicoes-validaram-prova-de-vida-de-22-milhoes-de-segurados-do-inss",
-  "title": "Eleições validaram prova de vida de 22 milhões de segurados do INSS",
-  "summary": "Parceria com o TSE regularizou a prova de vida de mais de 22,4 milhões de benefícios após o comparecimento às urnas.",
-  "bullets": [
-   "Cerca de 8 milhões dos segurados têm mais de 70 anos.",
-   "Iniciativa facilitou a prova de vida dos segurados, segundo o ministro.",
-   "Iniciativa conjunta entre INSS e TSE."
-  ],
-  "why": "Menos bloqueios de benefício por prova de vida em 2026.",
-  "category": "inss",
-  "source": "Agência Brasil",
-  "published": "2026-12-02",
-  "collected": "2026-12-09",
-  "image": "https://imagens.ebc.com.br/mELzviH0-qe8a4r_cHsJwHODqW8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/25/0d7a1502.jpg.jpeg?itok=ZuQRMe9N",
-  "impact": 2
- },
- {
-  "id": "432b976ec7",
-  "url": "https://www12.senado.leg.br/noticias/materias/2026/11/12/previdencia-e-bolsa-familia-terao-credito-de-r-149-bi-apos-aval-do-congresso",
-  "title": "Previdência e Bolsa Família terão crédito de R$ 149 bi após aval do Congresso",
-  "summary": "O Congresso autorizou o governo a contratar operações de crédito de até R$ 149,4 bilhões para pagar aposentadorias, pensões, Bolsa Família e outros benefícios.",
-  "bullets": [
-   "Autorização aprovada em 12/11/2026.",
-   "Texto segue para sanção presidencial.",
-   "Recursos destinados ao pagamento de aposentadorias, pensões, Bolsa Família e outros benefícios."
-  ],
-  "why": "Mostra o volume de recursos que sustenta o pagamento de benefícios.",
-  "category": "legislacao",
-  "source": "Agência Senado",
-  "published": "2026-11-12",
-  "collected": "2026-12-09",
-  "image": "https://www12.senado.leg.br/noticias/materias/2026/11/12/previdencia-e-bolsa-familia-terao-credito-de-r-149-bi-apos-aval-do-congresso/20261112_00658cc.jpg",
-  "impact": 3
- },
- {
-  "id": "7e4c8088ba",
-  "url": "https://www.correiodamanha.com.br/economia/justica/2026/12/340450-fraudes-no-bpc-de-idosos-geram-prejuizo-superior-a-rs-700-mil.html",
-  "title": "Fraudes no BPC de idosos geram prejuízo superior a R$ 700 mil",
-  "summary": "Investigação sobre fraudes em benefícios assistenciais a idosos aponta prejuízo acima de R$ 700 mil.",
-  "bullets": [
-   "Caso em apuração, segundo a reportagem.",
-   "Reforça o foco da fiscalização sobre o BPC.",
-   "Atenção a revisões e cortes administrativos de benefícios."
-  ],
-  "why": "Fiscalização mais dura pode gerar cortes e pedidos de revisão do BPC.",
-  "category": "inss",
-  "source": "Correio da Manhã",
-  "published": "2026-12-04",
-  "collected": "2026-12-09",
-  "image": "https://www.correiodamanha.com.br/_midias/jpg/2026/12/03/600x378/1_pf-762403.jpg",
-  "impact": 2
- },
- {
-  "id": "3c9a06f904",
-  "url": "https://noticias.stf.jus.br/postsnoticias/stf-valida-regra-que-altera-isencao-de-contribuicao-previdenciaria-sobre-aposentadoria-de-servidores-incapacitados/",
-  "title": "STF valida fim da isenção parcial de contribuição sobre aposentadoria de servidores incapacitados",
-  "summary": "Por maioria, o Supremo considerou válida a regra da Reforma de 2019 que revogou a isenção parcial da contribuição sobre proventos desses servidores (ADI 6336).",
-  "bullets": [
-   "Julgamento de 29/10/2026, por maioria.",
-   "Mantém a regra da Reforma da Previdência de 2019.",
-   "Decisão tomada em ação direta de inconstitucionalidade (ADI 6336)."
-  ],
-  "why": "Afeta o cálculo líquido de proventos de servidores aposentados por incapacidade.",
-  "category": "jurisprudencia",
-  "source": "STF",
-  "published": "2026-10-29",
-  "collected": "2026-12-09",
-  "image": "",
-  "impact": 3
- },
- {
-  "id": "27df34bf9f",
-  "url": "https://www12.senado.leg.br/noticias/materias/2026/10/16/congresso-promulga-o-fim-da-escala-6x1-e-aposentadoria-de-agentes-de-saude",
-  "title": "Congresso promulga o fim da escala 6x1 e aposentadoria especial de agentes de saúde",
-  "summary": "A emenda que cria aposentadoria especial para agentes comunitários de saúde e de combate às endemias foi promulgada.",
-  "bullets": [
-   "PEC aprovada no Senado com 73 votos a favor.",
-   "Promulgada como Emenda Constitucional 140.",
-   "Cria regime especial de aposentadoria para a categoria."
-  ],
-  "why": "Nova hipótese de aposentadoria especial no texto constitucional.",
-  "category": "legislacao",
-  "source": "Agência Senado",
-  "published": "2026-10-16",
-  "collected": "2026-12-09",
-  "image": "https://www12.senado.leg.br/noticias/materias/2026/10/16/congresso-promulga-o-fim-da-escala-6x1-e-aposentadoria-de-agentes-de-saude/20261016_00989sc.jpg",
-  "impact": 4
- },
- {
-  "id": "9e2d1be1da",
-  "url": "https://www.migalhas.com.br/quentes/457443/stf-derruba-idade-minima-para-aposentadoria-em-atividades-insalubres",
-  "title": "STF derruba idade mínima para aposentadoria em atividades insalubres",
-  "summary": "Por maioria, o Supremo considerou inconstitucional a idade mínima criada pela reforma da Previdência para a aposentadoria especial (ADI 6309).",
-  "bullets": [
-   "Mantida a vedação à conversão de tempo especial em comum.",
-   "Mantida a nova regra de cálculo do benefício.",
-   "Voto condutor: ministro André Mendonça."
-  ],
-  "why": "Reabre a aposentadoria especial sem idade mínima para expostos a agentes nocivos.",
-  "category": "jurisprudencia",
-  "source": "Migalhas",
-  "published": "2026-06-03",
-  "collected": "2026-12-09",
-  "image": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__06__SL__03__SL__cropped_ozecnwt3.lei.png._PROC_CP75CCH31622400.png?v=20260603161138",
-  "impact": 4
- },
- {
-  "id": "cf8247f884",
-  "url": "https://www.camara.leg.br/noticias/1266075-comissao-aprova-pagamento-integral-da-pensao-por-morte-para-segurados-do-inss/",
-  "title": "Comissão aprova pagamento integral da pensão por morte para segurados do INSS",
-  "summary": "A Comissão de Previdência aprovou texto que restabelece a pensão por morte integral, limitado ao RGPS. O projeto segue em análise.",
-  "bullets": [
-   "Aprovação em comissão, não alteração da lei.",
-   "Limitado aos segurados do RGPS.",
-   "Aguarda análise na Comissão de Finanças e Tributação."
-  ],
-  "why": "Projeto a acompanhar: pode reverter a regra de cotas da Reforma de 2019.",
-  "category": "legislacao",
-  "source": "Agência Câmara",
-  "published": "2026-04-24",
-  "collected": "2026-12-09",
-  "image": "",
-  "impact": 3
- },
- {
-  "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/pericia-medica-podera-ser-realizada-em-casa-ou-no-hospital-para-segurados-que-tiverem-dificuldade-de-locomocao",
-  "title": "Perícia médica poderá ser realizada em casa ou no hospital para segurados que tiverem dificuldade de locomoção",
-  "summary": "O Ministério da Previdência estabeleceu regras para atendimento pericial fora das agências, em casa ou no hospital, para pessoas com dificuldades de locomoção ou acessibilidade.",
-  "bullets": [
-   "A Portaria nº 1.678 institui a perícia externa, sujeita à avaliação de critérios por médico perito.",
-   "Não é preciso estar acamado ou internado para solicitar a modalidade; para atendimento em hospital, exige-se comprovação da internação.",
-   "O pedido pode ser apresentado pelo requerente ou representante legal com documentos que comprovem as limitações.",
-   "A negativa deve ser fundamentada e comunicada ao interessado."
-  ],
-  "why": "A medida oferece alternativa para pessoas que enfrentam dificuldades para chegar à agência e orienta a documentação do pedido.",
-  "category": "legislacao",
-  "source": "Ministério da Previdência Social",
-  "published": "2026-12-09",
-  "impact": 4,
-  "id": "981bd40b59",
-  "collected": "2026-12-10",
-  "image": ""
- },
- {
-  "url": "https://www.gov.br/inss/pt-br/inss-orienta-sobre-prova-de-vida-e-alerta-para-golpes",
-  "title": "INSS orienta sobre prova de vida e alerta para golpes",
-  "summary": "O INSS esclareceu como consultar a prova de vida e identificar mensagens falsas que usam ameaças de bloqueio do benefício.",
-  "bullets": [
-   "A ausência nas eleições, por si só, não cancela o benefício.",
-   "A comprovação é feita principalmente pelo cruzamento automático de dados governamentais.",
-   "O INSS informa que não envia links para solicitar a prova de vida nem pede senhas ou pagamentos para essa finalidade.",
-   "A situação pode ser consultada no Meu INSS ou pela Central 135."
-  ],
-  "why": "As orientações ajudam beneficiários e profissionais a verificar pendências e reconhecer tentativas de fraude.",
-  "category": "inss",
-  "source": "gov.br/inss",
-  "published": "2026-12-09",
-  "impact": 3,
-  "id": "22f1b70efb",
-  "collected": "2026-12-10",
-  "image": ""
- },
- {
-  "url": "https://www.gov.br/inss/pt-br/noticias/inss-inicia-teste-com-inteligencia-artificial-para-facilitar-uso-do-meu-inss",
-  "title": "INSS inicia teste com inteligência artificial para facilitar uso do Meu INSS",
-  "summary": "O INSS anunciou teste de inteligência artificial generativa na assistente virtual Helô para orientar usuários sobre benefícios e serviços.",
-  "bullets": [
-   "Os testes começam em 11 de dezembro com cerca de 70 mil usuários cadastrados na versão beta.",
-   "Será necessário atualizar o aplicativo para a versão beta mais recente.",
-   "A ferramenta terá caráter informativo e não analisará pedidos nem decidirá sobre concessões ou indeferimentos."
-  ],
-  "why": "O teste pode facilitar a orientação sobre serviços previdenciários, mas não substitui a análise dos requerimentos.",
-  "category": "inss",
-  "source": "gov.br/inss",
-  "published": "2026-12-09",
-  "impact": 2,
-  "id": "2797a3cf1f",
-  "collected": "2026-12-10",
-  "image": ""
- },
- {
-  "url": "https://www1.folha.uol.com.br/mercado/2026/12/pec-do-ajuste-fiscal-preve-que-inss-pode-deixar-de-pagar-atrasados-mesmo-apos-determinacao-da-justica-entenda.shtml",
-  "title": "PEC do ajuste fiscal prevê que INSS pode deixar de pagar atrasados mesmo após determinação da Justiça; entenda",
-  "summary": "Segundo a Folha, a PEC 26/2026 aprovada pelo Senado prevê reanálise administrativa quando documento ou fato determinante apresentado na Justiça não tiver sido submetido à administração. Na data da reportagem, o texto ainda aguardava votação na Câmara.",
-  "bullets": [
-   "A proposta prevê suspensão do processo para reanálise administrativa em até 60 dias nessa hipótese.",
-   "A reportagem aponta possível impacto sobre precatórios e requisições de pequeno valor e relata críticas do Instituto Brasileiro de Direito Previdenciário.",
-   "O Senado aprovou a proposta em 10 de dezembro; naquele momento, ela ainda dependia de tramitação na Câmara."
-  ],
-  "why": "A proposta abordava processos de benefícios e o recebimento de valores atrasados. A tramitação posterior está na notícia sobre a promulgação da emenda.",
-  "category": "legislacao",
-  "source": "Folha de S.Paulo",
-  "published": "2026-12-10",
-  "impact": 4,
-  "id": "6bcb2dae76",
-  "collected": "2026-12-10",
-  "image": ""
- },
- {
-  "url": "https://www.migalhas.com.br/depeso/469253/stf-e-o-calculo-da-aposentadoria-da-pessoa-com-deficiencia",
-  "title": "STF e o cálculo da aposentadoria da pessoa com deficiência",
-  "summary": "Artigo no Migalhas analisa o Tema 1.497 do STF, que discute os critérios de cálculo da aposentadoria da pessoa com deficiência após a reforma da Previdência.",
-  "bullets": [
-   "O RE 1.597.638 teve repercussão geral reconhecida em novembro de 2026.",
-   "A controvérsia envolve usar a média dos 80% maiores salários de contribuição ou a regra geral que considera 100% dos salários.",
-   "O STF ainda deverá julgar o mérito; o artigo apresenta a interpretação defendida por seu autor."
-  ],
-  "why": "A definição poderá orientar casos que discutem o valor desses benefícios, mas o resultado ainda não foi decidido.",
-  "category": "jurisprudencia",
-  "source": "Migalhas",
-  "published": "2026-12-09",
-  "impact": 3,
-  "id": "84379b0191",
-  "collected": "2026-12-10",
-  "image": ""
- },
- {
-  "id": "1cc3592bb9",
-  "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/mutirao-de-atendimentos-da-pericia-medica-federal-oferece-mais-de-7-mil-vagas-neste-fim-de-semana-12-e-13/",
-  "title": "Mutirão de atendimentos da Perícia Médica Federal oferece mais de 7 mil vagas neste fim de semana (12 e 13)",
-  "summary": "A Perícia Médica Federal realizará mutirão nos dias 12 e 13 de dezembro, com 7.522 vagas para perícias de benefícios por incapacidade e assistenciais.",
-  "bullets": [
-   "Os atendimentos abrangem 11 estados em quatro regiões e incluem perícias presenciais e conectadas.",
-   "Em dados extraídos em 10 de dezembro, 3.170 vagas estavam agendadas e 4.352 permaneciam disponíveis.",
-   "O agendamento deve ser feito pelo Meu INSS ou pela Central 135; a disponibilidade varia conforme a unidade."
-  ],
-  "why": "O mutirão oferece oportunidade de antecipar perícias, conforme a disponibilidade de cada localidade.",
-  "category": "inss",
-  "source": "Ministério da Previdência Social",
-  "published": "2026-12-10",
-  "collected": "2026-12-11",
-  "image": "",
-  "impact": 3
- },
- {
-  "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos",
-  "title": "Congresso promulga emenda do ajuste, com gatilhos para corte de gastos",
-  "summary": "O Congresso promulgou a Emenda Constitucional 143, originada da PEC 26/2026, com medidas fiscais e programa permanente de combate a fraudes e pagamentos indevidos em benefícios.",
-  "bullets": [
-   "O Senado aprovou a proposta em 10 de dezembro e a Câmara concluiu a votação em 11 de dezembro.",
-   "A emenda prevê um programa permanente de combate a fraudes e pagamentos indevidos de benefícios sociais e previdenciários.",
-   "O texto cria mecanismos de revisão de precatórios antes de sua inclusão no orçamento da União."
-  ],
-  "why": "Atualiza a situação da PEC já acompanhada na edição anterior e exige atenção aos efeitos das novas regras sobre benefícios e precatórios.",
-  "category": "legislacao",
-  "source": "Agência Senado",
-  "published": "2026-12-11",
-  "impact": 4,
-  "id": "488aec7afe",
-  "collected": "2026-12-14",
-  "image": ""
- },
- {
-  "url": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/11122026-primeira-secao-vai-definir-se-incide-contribuicao-previdenciaria-patronal-no-rateio-do-fundeb-e-do-fundef.aspx",
-  "title": "Primeira Seção vai definir se incide contribuição previdenciária patronal no rateio do Fundeb e do Fundef",
-  "summary": "O STJ vai definir se incide contribuição previdenciária patronal sobre valores pagos a profissionais da educação básica no rateio ordinário do Fundeb e do Fundef.",
-  "bullets": [
-   "A questão será examinada no REsp 2.270.423, Tema 1.487, sob relatoria da ministra Regina Helena Costa.",
-   "O tribunal determinou a suspensão nacional dos processos sobre o tema; a instrução e a análise de pedidos de tutela provisória podem prosseguir.",
-   "O mérito da controvérsia ainda será definido pelo STJ."
-  ],
-  "why": "A futura definição poderá orientar a incidência da contribuição patronal e processos sobre o mesmo assunto em todo o país.",
-  "category": "jurisprudencia",
-  "source": "STJ",
-  "published": "2026-12-11",
-  "impact": 3,
-  "id": "92ad582081",
-  "collected": "2026-12-14",
-  "image": ""
- },
- {
-  "url": "https://www.camara.leg.br/noticias/1328563-comissao-aprova-ampliacao-da-isencao-do-ir-para-aposentados-e-pensionistas-a-partir-dos-70-anos",
-  "title": "Comissão aprova ampliação da isenção do IR para aposentados e pensionistas a partir dos 70 anos",
-  "summary": "Comissão da Câmara aprovou projeto que amplia, conforme a idade, a parcela isenta de imposto de renda para aposentados e pensionistas a partir dos 70 anos.",
-  "bullets": [
-   "O PL 1819/2026 prevê acréscimos à parcela isenta a cada cinco anos a partir dos 70 anos.",
-   "A proposta contempla rendimentos de aposentadoria, pensão, reserva remunerada ou reforma, nas hipóteses descritas no texto.",
-   "O projeto ainda será analisado pelas comissões de Finanças e Tributação e de Constituição e Justiça; ainda não é lei."
-  ],
-  "why": "A proposta pode afetar a tributação de rendimentos de pessoas aposentadas e pensionistas, caso seja aprovada.",
-  "category": "legislacao",
-  "source": "Agência Câmara",
-  "published": "2026-12-11",
-  "impact": 3,
-  "id": "cdd686c7f4",
-  "collected": "2026-12-14",
-  "image": ""
- },
- {
-  "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/mps-prorroga-consulta-publica-sobre-nova-metodologia-do-ntep",
-  "title": "MPS prorroga consulta pública sobre nova metodologia do NTEP",
-  "summary": "O Ministério da Previdência prorrogou até 11 de janeiro de 2027 a consulta pública sobre a metodologia do Nexo Técnico Epidemiológico Previdenciário (NTEP).",
-  "bullets": [
-   "A participação ocorre pela plataforma Brasil Participativo.",
-   "O NTEP cruza dados de afastamentos para identificar possível associação entre doença ou lesão e atividade econômica do empregador.",
-   "O ministério busca atualizar a Lista C do Anexo II do Decreto nº 3.048/1999."
-  ],
-  "why": "A consulta permite apresentar contribuições sobre um instrumento usado na análise da relação entre adoecimento e trabalho.",
-  "category": "inss",
-  "source": "Ministério da Previdência Social",
-  "published": "2026-12-11",
-  "impact": 3,
-  "id": "c3959943be",
-  "collected": "2026-12-14",
-  "image": ""
- },
- {
-  "url": "https://www12.senado.leg.br/radio/1/noticia/2026/12/14/projeto-exclui-renda-de-cuidador-familiar-do-calculo-do-bpc",
-  "title": "Projeto exclui renda de cuidador familiar do cálculo do BPC",
-  "summary": "A Comissão de Direitos Humanos do Senado aprovou sugestão convertida em projeto de lei para excluir parte da renda de cuidador familiar no cálculo de acesso ao BPC.",
-  "bullets": [
-   "A proposta limita a exclusão da renda do trabalho a um salário mínimo.",
-   "O familiar deve exercer o cuidado de forma efetiva e frequente, segundo a Rádio Senado.",
-   "A sugestão SUG 26/2026 foi transformada em projeto de lei da comissão e ainda precisa tramitar."
-  ],
-  "why": "A medida poderá alterar a análise de renda familiar no BPC se for aprovada e entrar em vigor; ainda não é lei.",
-  "category": "legislacao",
-  "source": "Rádio Senado",
-  "published": "2026-12-14",
-  "impact": 3,
-  "id": "3ec521177d",
-  "collected": "2026-12-15",
-  "image": ""
- },
- {
-  "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/mutiroes-registram-mais-de-6-mil-atendimentos-nos-dias-12-e-13-de-dezembro",
-  "title": "Mutirões registram mais de 6 mil atendimentos nos dias 12 e 13 de dezembro",
-  "summary": "O Ministério da Previdência informou que os mutirões de 12 e 13 de dezembro realizaram mais de 6 mil atendimentos presenciais em parceria com o INSS.",
-  "bullets": [
-   "A mobilização ocorreu em 33 Agências da Previdência Social.",
-   "A ação envolveu a Perícia Médica Federal e o INSS.",
-   "O objetivo informado foi ampliar a oferta de serviços e dar andamento às demandas de avaliação médico-pericial."
-  ],
-  "why": "O balanço apresenta o resultado dos mutirões de perícia anunciados na edição anterior.",
-  "category": "inss",
-  "source": "Ministério da Previdência Social",
-  "published": "2026-12-14",
-  "impact": 2,
-  "id": "e8301a6d12",
-  "collected": "2026-12-15",
-  "image": ""
- },
- {
-  "url": "https://www.gov.br/inss/pt-br/noticias/reclamacoes-na-ouvidoria-do-inss-caem-32-entre-janeiro-e-setembro/",
-  "title": "Reclamações na Ouvidoria do INSS caem 32% entre janeiro e setembro",
-  "summary": "Segundo o INSS, as reclamações registradas em sua ouvidoria passaram de 39.686 em janeiro para 26.875 em setembro de 2026, queda de 32,3%.",
-  "bullets": [
-   "As queixas por demora na análise de requerimentos caíram de 14.482 para 2.882, conforme os dados divulgados.",
-   "As reclamações relacionadas ao BPC para pessoas com deficiência passaram de 3.942 em fevereiro para 401 em setembro.",
-   "A ouvidoria recebe manifestações pela plataforma Fala.BR."
-  ],
-  "why": "Os dados da ouvidoria oferecem um indicador de reclamações sobre os serviços; isoladamente, não medem toda a demanda ou a qualidade do atendimento.",
-  "category": "inss",
-  "source": "gov.br/inss",
-  "published": "2026-12-14",
-  "impact": 2,
-  "id": "541e790740",
-  "collected": "2026-12-15",
-  "image": ""
- },
- {
-  "id": "8aa5d7c6bd",
-  "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/previdencia-social-amplia-concessao-de-beneficios-em-48-e-reduz-tempo-medio-de-espera-para-21-dias",
-  "title": "Previdência Social amplia concessão de benefícios em 48% e reduz tempo médio de espera para 21 dias",
-  "summary": "Em balanço apresentado ao Conselho Nacional de Previdência Social, o Ministério informou crescimento de 48% na média mensal de concessões desde 2023 e tempo médio de decisão de 21 dias.",
-  "bullets": [
-   "O tempo médio para decidir pedidos era de 21 dias em 13 de dezembro, segundo o ministério.",
-   "A média mensal de concessões passou de 501 mil em 2023 para 741 mil entre janeiro e novembro de 2026.",
-   "O balanço informa ressarcimento de R$ 3,65 bilhões a 5,15 milhões de pessoas por descontos associativos indevidos."
-  ],
-  "why": "Os indicadores ajudam a acompanhar o atendimento e o ressarcimento de beneficiários; são dados do governo e a média não define o prazo de cada pedido.",
-  "category": "inss",
-  "source": "Ministério da Previdência Social",
-  "published": "2026-12-15",
-  "collected": "2026-12-16",
-  "image": "",
-  "impact": 3
- },
- {
-  "url": "https://www12.senado.leg.br/noticias/materias/2026/12/16/aposentadoria-para-trabalhadora-rural-identificada-como-dona-de-casa-avanca",
-  "title": "Aposentadoria para trabalhadora rural identificada como dona de casa avança",
-  "summary": "A Comissão de Direitos Humanos do Senado aprovou projeto sobre a comprovação de atividade rural de mulheres para fins previdenciários.",
-  "bullets": [
-   "O PL 2.047/2023 prevê que registros como “do lar” não impeçam, por si só, o reconhecimento da condição de segurada especial.",
-   "O texto admite documentos da própria trabalhadora e, nas condições previstas, de familiares para comprovação.",
-   "O projeto segue para a Comissão de Assuntos Sociais e ainda não é lei."
-  ],
-  "why": "A proposta busca facilitar a comprovação do trabalho rural em pedidos de benefícios, incluindo aposentadoria.",
-  "category": "legislacao",
-  "source": "Agência Senado",
-  "impact": 4,
-  "id": "d932235365",
-  "published": "2026-12-16",
-  "collected": "2026-12-17",
-  "image": ""
- },
- {
-  "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/previdencia-social-tera-projeto-de-r-15-milhoes-para-desenvolvimento-de-solucoes-em-inteligencia-artificial",
-  "title": "Previdência Social terá projeto de R$ 15 milhões para desenvolvimento de soluções em inteligência artificial",
-  "summary": "O Ministério da Previdência e a Fundação CPQD desenvolverão o IAPREV para apoiar recursos administrativos e análise de dados de saúde e segurança do trabalho.",
-  "bullets": [
-   "O projeto prevê R$ 15 milhões do FNDCT, por meio da Finep, e duração de 24 meses.",
-   "Entre as ferramentas previstas estão apoio a minutas preliminares e análise de processos no Conselho de Recursos da Previdência Social.",
-   "O acordo veda decisões administrativas finais sem intervenção humana e prevê avaliações de segurança e privacidade."
-  ],
-  "why": "As ferramentas podem alterar o fluxo de análise dos recursos, mantendo a decisão final sob responsabilidade humana.",
-  "category": "inss",
-  "source": "Ministério da Previdência Social",
-  "impact": 3,
-  "id": "fd89f01c0d",
-  "published": "2026-12-16",
-  "collected": "2026-12-17",
-  "image": ""
- },
- {
-  "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/conselho-de-recursos-da-previdencia-social-bate-recorde-historico-e-analisa-quase-1-1-milhao-de-processos-em-2026",
-  "title": "Conselho de Recursos da Previdência Social bate recorde histórico e analisa quase 1,1 milhão de processos em 2026",
-  "summary": "Segundo o Ministério da Previdência, o CRPS analisou 1.098.725 recursos entre janeiro e novembro de 2026.",
-  "bullets": [
-   "O ministério informa que as pendências com mais de 180 dias passaram de 280.555 em 2024 para 31.545 em 2026.",
-   "O indicador de tempo de espera informado para 2026 foi de 155 dias, ante 365 dias em 2024.",
-   "A presidência do conselho projetou cerca de 1,2 milhão de análises até o fim do ano."
-  ],
-  "why": "O balanço permite acompanhar o andamento dos recursos administrativos; o tempo de cada processo varia conforme sua complexidade.",
-  "category": "inss",
-  "source": "Ministério da Previdência Social",
-  "impact": 3,
-  "id": "1cb8113c2e",
-  "published": "2026-12-16",
-  "collected": "2026-12-17",
-  "image": ""
- },
- {
-  "url": "https://www.oab.org.br/noticia/64986/oab-participa-de-reuniao-sobre-cumprimento-de-acordo-do-stf-para-concessao-de-beneficios-previdenciarios",
-  "title": "OAB participa de reunião sobre cumprimento de acordo do STF para concessão de benefícios previdenciários",
-  "summary": "A OAB relatou discussão sobre prazos, perícias e avaliações sociais no comitê que acompanha o acordo do STF sobre análise de benefícios pelo INSS.",
-  "bullets": [
-   "O acompanhamento envolve o Tema 1.066 do STF, relativo ao RE 1.171.152/SC.",
-   "A OAB apontou pendências antigas e dificuldades em benefícios por incapacidade e BPC.",
-   "Segundo a entidade, foram debatidos ajustes de relatórios e melhorias na apresentação de valores atrasados."
-  ],
-  "why": "A reunião evidencia gargalos que ainda afetam pedidos e o acompanhamento de prazos para benefícios.",
-  "category": "jurisprudencia",
-  "source": "OAB Nacional",
-  "impact": 3,
-  "id": "5524944c24",
-  "published": "2026-12-16",
-  "collected": "2026-12-17",
-  "image": ""
- },
- {
-  "url": "https://www.gov.br/inss/pt-br/assuntos/confira-o-funcionamento-das-agencias-do-inss-neste-fim-de-ano",
-  "title": "Confira o funcionamento das agências do INSS neste fim de ano",
-  "summary": "O INSS divulgou horários especiais de atendimento para o Natal e o Ano Novo, mantendo os serviços digitais do Meu INSS disponíveis.",
-  "bullets": [
-   "Não haverá atendimento presencial nas agências em 25 de dezembro e 1º de janeiro.",
-   "Nos dias 24 e 31 de dezembro, o expediente nas agências será reduzido até as 13h, segundo o INSS.",
-   "Nessas vésperas, a Central 135 terá atendimento humano das 7h às 18h; nos feriados haverá atendimento eletrônico."
-  ],
-  "why": "As informações ajudam a planejar atendimentos e evitar deslocamentos sem expediente.",
-  "category": "inss",
-  "source": "gov.br/inss",
-  "impact": 2,
-  "id": "9da4f46af3",
-  "published": "2026-12-16",
-  "collected": "2026-12-17",
-  "image": ""
- },
- {
-  "url": "https://www.lex.com.br/portaria-conjunta-inss-dirben-e-inss-crps-no-55-de-9-de-dezembro-de-2026/",
-  "title": "PORTARIA CONJUNTA INSS/DIRBEN e INSS/CRPS Nº 55, DE 9 DE DEZEMBRO DE 2026",
-  "summary": "A Portaria Conjunta nº 55 disciplina hipóteses excepcionais e procedimentos para dispensa do cumprimento de decisões recursais do Conselho de Recursos da Previdência Social.",
-  "bullets": [
-   "O texto foi publicado no Diário Oficial de 16 de dezembro, segundo a reprodução da Lex.",
-   "Em caso de benefício posterior incompatível, prevê comunicação ao interessado com comparativo de cálculos e prazo de 30 dias para opção.",
-   "A norma exige instrução e comunicação ao CRPS nas hipóteses especificadas e prevê situações em que a decisão deve ser cumprida."
-  ],
-  "why": "A norma orienta o tratamento de decisões de recursos e a comunicação com segurados em situações excepcionais.",
-  "category": "legislacao",
-  "source": "Lex Editora",
-  "impact": 4,
-  "id": "32e608563c",
-  "published": "2026-12-17",
-  "collected": "2026-12-18",
-  "image": ""
- },
- {
-  "url": "https://www.oab.org.br/noticia/64993/oab-amplia-acao-no-stf-contra-a-emenda-do-ajuste-fiscal-e-contesta-o-fim-do-foro-do-distrito-federal",
-  "title": "OAB amplia ação no STF contra a emenda do ajuste fiscal e contesta o fim do foro do Distrito Federal",
-  "summary": "A OAB aditou a ADI 8.074, que questiona a EC 143/2026, para contestar também a retirada do foro do Distrito Federal entre as opções em ações contra a União.",
-  "bullets": [
-   "A ação, ajuizada em 12 de dezembro, está sob relatoria do ministro André Mendonça.",
-   "O aditamento complementa os pedidos sobre precatórios e reitera a solicitação de análise cautelar dos dispositivos que afetam ações previdenciárias.",
-   "A entidade pede, entre outros pontos, a preservação da parte incontroversa de créditos caso seja mantido o incidente de conformidade."
-  ],
-  "why": "O andamento da ação pode afetar a tramitação de ações previdenciárias e o pagamento de precatórios; os pedidos ainda dependem de decisão judicial.",
-  "category": "jurisprudencia",
-  "source": "OAB Nacional",
-  "impact": 4,
-  "id": "c66d9bbde5",
-  "published": "2026-12-17",
-  "collected": "2026-12-18",
-  "image": ""
- },
- {
-  "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/cdh-aprova-garantia-de-atendimento-presencial-a-idosos-em-servicos-essenciais",
-  "title": "CDH aprova garantia de atendimento presencial a idosos em serviços essenciais",
-  "summary": "Comissão do Senado aprovou projeto para assegurar atendimento presencial e suporte humano a pessoas idosas em serviços essenciais, inclusive previdência social.",
-  "bullets": [
-   "O PL 1.159/2026 prevê apoio ao uso de canais digitais e medidas de acessibilidade.",
-   "O texto assegura ao usuário a escolha entre atendimento presencial, digital ou com suporte humano, conforme a proposta.",
-   "A matéria segue para a Câmara se não houver recurso para votação no Plenário do Senado; ainda não é lei."
-  ],
-  "why": "A proposta pode ampliar a proteção de pessoas que encontram dificuldades para acessar serviços previdenciários digitais.",
-  "category": "legislacao",
-  "source": "Agência Senado",
-  "impact": 3,
-  "id": "4b6dc19a61",
-  "published": "2026-12-17",
-  "collected": "2026-12-18",
-  "image": ""
- },
- {
-  "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/operacao-combate-fraude-previdenciarias-no-rio-grande-do-norte",
-  "title": "Operação combate fraudes previdenciárias no Rio Grande do Norte",
-  "summary": "A Força-Tarefa Previdenciária e a Polícia Federal deflagraram a Operação Orange para investigar reativações irregulares de benefícios com uso indevido de credenciais do INSS.",
-  "bullets": [
-   "Foram cumpridos oito mandados de busca e apreensão no Rio Grande do Norte e em São Paulo, segundo o ministério.",
-   "O órgão informou bloqueios que impediram o saque de mais de R$ 1 milhão em valores gerados pelas reativações investigadas.",
-   "A Polícia Federal solicitou o sequestro de cerca de R$ 13 milhões em movimentações financeiras suspeitas."
-  ],
-  "why": "O caso mostra a investigação de possível fraude em benefícios e o uso indevido de credenciais, sem antecipar conclusões judiciais.",
-  "category": "inss",
-  "source": "Ministério da Previdência Social",
-  "impact": 2,
-  "id": "174871617a",
-  "published": "2026-12-17",
-  "collected": "2026-12-18",
-  "image": ""
- }
+  {
+    "id": "bc44d6d450",
+    "url": "https://previdenciarista.com/blog/tema-1-370-stj-conclui-que-prazo-para-revisao-de-aposentadoria-e-unico/",
+    "title": "STJ conclui Tema 1.370: prazo para revisar benefício é único, de dez anos",
+    "summary": "A Primeira Seção do STJ concluiu, por maioria, que o prazo para revisar o ato de concessão do benefício segue correndo mesmo quando o segurado pede a revisão ao INSS.",
+    "bullets": [
+      "Prazo de dez anos, contado do primeiro dia do mês seguinte ao recebimento da primeira prestação.",
+      "Afasta a tese do \"10 + 10\": o pedido administrativo não abre novo prazo para ação judicial.",
+      "A fonte é secundária. Confira o acórdão e a redação do tema no site do STJ antes de usar em peça."
+    ],
+    "why": "Muda a estratégia para revisões de benefícios concedidos há quase dez anos: o prazo não é renovado pelo requerimento ao INSS.",
+    "category": "jurisprudencia",
+    "source": "Previdenciarista",
+    "published": "2026-12-03",
+    "collected": "2026-12-09",
+    "image": "",
+    "impact": 4
+  },
+  {
+    "id": "242980eb03",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inss-divulga-calendario-de-pagamentos-para-2027",
+    "title": "INSS divulga calendário de pagamentos de 2027",
+    "summary": "Cronograma vale para mais de 42 milhões de benefícios pagos todos os meses, com datas separadas para quem recebe um salário mínimo e para quem ganha mais.",
+    "bullets": [
+      "Em janeiro, quem recebe até um salário mínimo tem depósitos de 25/01 a 05/02.",
+      "Segurados acima do piso recebem na primeira semana de fevereiro, segundo a matéria.",
+      "O reajuste de 2027 entra na folha de janeiro."
+    ],
+    "why": "Útil para orientar clientes sobre prazos de pagamento e atrasados do início do ano.",
+    "category": "inss",
+    "source": "Agência Brasil",
+    "published": "2026-12-08",
+    "collected": "2026-12-09",
+    "image": "https://imagens.ebc.com.br/VDkDOsSO5mpjQwq44QIieq07V_E=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/notas_50_20_10_05_02-1.jpg?itok=vPLZL4Fr",
+    "impact": 3
+  },
+  {
+    "id": "333e0af3cc",
+    "url": "https://www.gov.br/inss/pt-br/noticias/inss-2027-conheca-as-novas-regras-para-se-aposentar",
+    "title": "INSS 2027: conheça as novas regras para se aposentar",
+    "summary": "O INSS detalha as medidas de 2027 conforme o cronograma de transição previsto na Reforma da Previdência de 2019.",
+    "bullets": [
+      "Quem completar todos os requisitos de uma modalidade até 31/12/2026 tem direito adquirido.",
+      "Em 2027, a regra de transição dos homens chega ao limite de 65 anos.",
+      "Para as mulheres, a idade continua subindo até 62 anos, em 2031."
+    ],
+    "why": "Vence o prazo para garantir direito adquirido pelas regras vigentes em 2026.",
+    "category": "inss",
+    "source": "gov.br/inss",
+    "published": "2026-11-26",
+    "collected": "2026-12-09",
+    "image": "https://www.gov.br/inss/pt-br/noticias/inss-2027-conheca-as-novas-regras-para-se-aposentar/img_0397-jpg.jpeg/@@images/c933b464-b4b2-4cd2-8685-4ea75bdeb0de.jpeg",
+    "impact": 4
+  },
+  {
+    "id": "a0ede4bc90",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/previdencia-tera-ajustes-mas-sem-mudanca-na-idade-minima-diz-wolney",
+    "title": "Previdência terá ajustes, mas sem mudança na idade mínima, diz ministro",
+    "summary": "O ministro Wolney Queiroz afirmou que Lula determinou cuidado com os aposentados e que a Previdência passa por \"melhor momento\".",
+    "bullets": [
+      "É uma declaração do ministro, não uma medida aprovada.",
+      "Os serviços do INSS seguem em ajuste para ganhar eficiência.",
+      "Governo diz que não pretende aumentar a idade mínima no próximo mandato."
+    ],
+    "why": "Sinaliza o tom da agenda previdenciária para 2027, sem proposta formal.",
+    "category": "inss",
+    "source": "Agência Brasil",
+    "published": "2026-12-02",
+    "collected": "2026-12-09",
+    "image": "https://imagens.ebc.com.br/1L_06f9DulFN2XfAudTzM8wcTj4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/02/wolney-voz-do-brasil-mc_abr_02122026-6.jpg?itok=GAwwsmlA",
+    "impact": 3
+  },
+  {
+    "id": "aae4673738",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-bancos",
+    "title": "Pacote fiscal prevê aperto em limite de gastos e tributos a bancos",
+    "summary": "Governo estima economia de até R$ 78 bilhões em 2027 e R$ 297,8 bilhões até 2030, com foco declarado na fiscalização de pagamentos irregulares.",
+    "bullets": [
+      "Segundo a cobertura, não há plano de alterar regras de concessão nem reduzir valores de aposentadorias, pensões e BPC.",
+      "Mecanismos para conter o crescimento das despesas previdenciárias.",
+      "Acompanhar a tramitação das medidas no Congresso."
+    ],
+    "why": "Medidas de controle de gastos podem afetar benefícios assistenciais e fiscalização.",
+    "category": "fiscal",
+    "source": "Agência Brasil",
+    "published": "2026-12-07",
+    "collected": "2026-12-09",
+    "image": "https://imagens.ebc.com.br/YGZ2n1ueTfwP7sNadG63slfP9n0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/07/55695996654_725f42fce6_o.jpg?itok=hKCrxYfS",
+    "impact": 3
+  },
+  {
+    "id": "65f1d56ceb",
+    "url": "https://agenciagov.ebc.com.br/noticias/202612/fila-de-espera-do-inss-continua-zerada-afirma-ministro",
+    "title": "Fila de espera do INSS continua zerada, afirma ministro da Previdência",
+    "summary": "Perícias médicas, atendimentos e pedidos de aposentadoria estão dentro do prazo legal de 45 dias desde agosto, segundo o titular da pasta.",
+    "bullets": [
+      "Tempo médio de análise de 23 dias, segundo o ministro.",
+      "São dados do governo, sem verificação independente.",
+      "Prazo legal de resposta: 45 dias."
+    ],
+    "why": "Referência para cobrar o prazo legal em mandados de segurança por demora.",
+    "category": "inss",
+    "source": "Agência Gov",
+    "published": "2026-12-02",
+    "collected": "2026-12-09",
+    "image": "https://agenciagov.ebc.com.br/noticias/202612/fila-de-espera-do-inss-continua-zerada-afirma-ministro/@@download/image/pzzb2415.webp",
+    "impact": 2
+  },
+  {
+    "id": "3c62096cf6",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/eleicoes-validaram-prova-de-vida-de-22-milhoes-de-segurados-do-inss",
+    "title": "Eleições validaram prova de vida de 22 milhões de segurados do INSS",
+    "summary": "Parceria com o TSE regularizou a prova de vida de mais de 22,4 milhões de benefícios após o comparecimento às urnas.",
+    "bullets": [
+      "Cerca de 8 milhões dos segurados têm mais de 70 anos.",
+      "Iniciativa facilitou a prova de vida dos segurados, segundo o ministro.",
+      "Iniciativa conjunta entre INSS e TSE."
+    ],
+    "why": "Menos bloqueios de benefício por prova de vida em 2026.",
+    "category": "inss",
+    "source": "Agência Brasil",
+    "published": "2026-12-02",
+    "collected": "2026-12-09",
+    "image": "https://imagens.ebc.com.br/mELzviH0-qe8a4r_cHsJwHODqW8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/25/0d7a1502.jpg.jpeg?itok=ZuQRMe9N",
+    "impact": 2
+  },
+  {
+    "id": "432b976ec7",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/11/12/previdencia-e-bolsa-familia-terao-credito-de-r-149-bi-apos-aval-do-congresso",
+    "title": "Previdência e Bolsa Família terão crédito de R$ 149 bi após aval do Congresso",
+    "summary": "O Congresso autorizou o governo a contratar operações de crédito de até R$ 149,4 bilhões para pagar aposentadorias, pensões, Bolsa Família e outros benefícios.",
+    "bullets": [
+      "Autorização aprovada em 12/11/2026.",
+      "Texto segue para sanção presidencial.",
+      "Recursos destinados ao pagamento de aposentadorias, pensões, Bolsa Família e outros benefícios."
+    ],
+    "why": "Mostra o volume de recursos que sustenta o pagamento de benefícios.",
+    "category": "legislacao",
+    "source": "Agência Senado",
+    "published": "2026-11-12",
+    "collected": "2026-12-09",
+    "image": "https://www12.senado.leg.br/noticias/materias/2026/11/12/previdencia-e-bolsa-familia-terao-credito-de-r-149-bi-apos-aval-do-congresso/20261112_00658cc.jpg",
+    "impact": 3
+  },
+  {
+    "id": "7e4c8088ba",
+    "url": "https://www.correiodamanha.com.br/economia/justica/2026/12/340450-fraudes-no-bpc-de-idosos-geram-prejuizo-superior-a-rs-700-mil.html",
+    "title": "Fraudes no BPC de idosos geram prejuízo superior a R$ 700 mil",
+    "summary": "Investigação sobre fraudes em benefícios assistenciais a idosos aponta prejuízo acima de R$ 700 mil.",
+    "bullets": [
+      "Caso em apuração, segundo a reportagem.",
+      "Reforça o foco da fiscalização sobre o BPC.",
+      "Atenção a revisões e cortes administrativos de benefícios."
+    ],
+    "why": "Fiscalização mais dura pode gerar cortes e pedidos de revisão do BPC.",
+    "category": "inss",
+    "source": "Correio da Manhã",
+    "published": "2026-12-04",
+    "collected": "2026-12-09",
+    "image": "https://www.correiodamanha.com.br/_midias/jpg/2026/12/03/600x378/1_pf-762403.jpg",
+    "impact": 2
+  },
+  {
+    "id": "3c9a06f904",
+    "url": "https://noticias.stf.jus.br/postsnoticias/stf-valida-regra-que-altera-isencao-de-contribuicao-previdenciaria-sobre-aposentadoria-de-servidores-incapacitados/",
+    "title": "STF valida fim da isenção parcial de contribuição sobre aposentadoria de servidores incapacitados",
+    "summary": "Por maioria, o Supremo considerou válida a regra da Reforma de 2019 que revogou a isenção parcial da contribuição sobre proventos desses servidores (ADI 6336).",
+    "bullets": [
+      "Julgamento de 29/10/2026, por maioria.",
+      "Mantém a regra da Reforma da Previdência de 2019.",
+      "Decisão tomada em ação direta de inconstitucionalidade (ADI 6336)."
+    ],
+    "why": "Afeta o cálculo líquido de proventos de servidores aposentados por incapacidade.",
+    "category": "jurisprudencia",
+    "source": "STF",
+    "published": "2026-10-29",
+    "collected": "2026-12-09",
+    "image": "",
+    "impact": 3
+  },
+  {
+    "id": "27df34bf9f",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/10/16/congresso-promulga-o-fim-da-escala-6x1-e-aposentadoria-de-agentes-de-saude",
+    "title": "Congresso promulga o fim da escala 6x1 e aposentadoria especial de agentes de saúde",
+    "summary": "A emenda que cria aposentadoria especial para agentes comunitários de saúde e de combate às endemias foi promulgada.",
+    "bullets": [
+      "PEC aprovada no Senado com 73 votos a favor.",
+      "Promulgada como Emenda Constitucional 140.",
+      "Cria regime especial de aposentadoria para a categoria."
+    ],
+    "why": "Nova hipótese de aposentadoria especial no texto constitucional.",
+    "category": "legislacao",
+    "source": "Agência Senado",
+    "published": "2026-10-16",
+    "collected": "2026-12-09",
+    "image": "https://www12.senado.leg.br/noticias/materias/2026/10/16/congresso-promulga-o-fim-da-escala-6x1-e-aposentadoria-de-agentes-de-saude/20261016_00989sc.jpg",
+    "impact": 4
+  },
+  {
+    "id": "9e2d1be1da",
+    "url": "https://www.migalhas.com.br/quentes/457443/stf-derruba-idade-minima-para-aposentadoria-em-atividades-insalubres",
+    "title": "STF derruba idade mínima para aposentadoria em atividades insalubres",
+    "summary": "Por maioria, o Supremo considerou inconstitucional a idade mínima criada pela reforma da Previdência para a aposentadoria especial (ADI 6309).",
+    "bullets": [
+      "Mantida a vedação à conversão de tempo especial em comum.",
+      "Mantida a nova regra de cálculo do benefício.",
+      "Voto condutor: ministro André Mendonça."
+    ],
+    "why": "Reabre a aposentadoria especial sem idade mínima para expostos a agentes nocivos.",
+    "category": "jurisprudencia",
+    "source": "Migalhas",
+    "published": "2026-06-03",
+    "collected": "2026-12-09",
+    "image": "https://medproc.migalhas.com.br/https__img5.migalhas.com.br__SL__gf_base__SL__empresas__SL__miga__SL__imagens__SL__2026__SL__06__SL__03__SL__cropped_ozecnwt3.lei.png._PROC_CP75CCH31622400.png?v=20260603161138",
+    "impact": 4
+  },
+  {
+    "id": "cf8247f884",
+    "url": "https://www.camara.leg.br/noticias/1266075-comissao-aprova-pagamento-integral-da-pensao-por-morte-para-segurados-do-inss/",
+    "title": "Comissão aprova pagamento integral da pensão por morte para segurados do INSS",
+    "summary": "A Comissão de Previdência aprovou texto que restabelece a pensão por morte integral, limitado ao RGPS. O projeto segue em análise.",
+    "bullets": [
+      "Aprovação em comissão, não alteração da lei.",
+      "Limitado aos segurados do RGPS.",
+      "Aguarda análise na Comissão de Finanças e Tributação."
+    ],
+    "why": "Projeto a acompanhar: pode reverter a regra de cotas da Reforma de 2019.",
+    "category": "legislacao",
+    "source": "Agência Câmara",
+    "published": "2026-04-24",
+    "collected": "2026-12-09",
+    "image": "",
+    "impact": 3
+  },
+  {
+    "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/pericia-medica-podera-ser-realizada-em-casa-ou-no-hospital-para-segurados-que-tiverem-dificuldade-de-locomocao",
+    "title": "Perícia médica poderá ser realizada em casa ou no hospital para segurados que tiverem dificuldade de locomoção",
+    "summary": "O Ministério da Previdência estabeleceu regras para atendimento pericial fora das agências, em casa ou no hospital, para pessoas com dificuldades de locomoção ou acessibilidade.",
+    "bullets": [
+      "A Portaria nº 1.678 institui a perícia externa, sujeita à avaliação de critérios por médico perito.",
+      "Não é preciso estar acamado ou internado para solicitar a modalidade; para atendimento em hospital, exige-se comprovação da internação.",
+      "O pedido pode ser apresentado pelo requerente ou representante legal com documentos que comprovem as limitações.",
+      "A negativa deve ser fundamentada e comunicada ao interessado."
+    ],
+    "why": "A medida oferece alternativa para pessoas que enfrentam dificuldades para chegar à agência e orienta a documentação do pedido.",
+    "category": "legislacao",
+    "source": "Ministério da Previdência Social",
+    "published": "2026-12-09",
+    "impact": 4,
+    "id": "981bd40b59",
+    "collected": "2026-12-10",
+    "image": ""
+  },
+  {
+    "url": "https://www.gov.br/inss/pt-br/inss-orienta-sobre-prova-de-vida-e-alerta-para-golpes",
+    "title": "INSS orienta sobre prova de vida e alerta para golpes",
+    "summary": "O INSS esclareceu como consultar a prova de vida e identificar mensagens falsas que usam ameaças de bloqueio do benefício.",
+    "bullets": [
+      "A ausência nas eleições, por si só, não cancela o benefício.",
+      "A comprovação é feita principalmente pelo cruzamento automático de dados governamentais.",
+      "O INSS informa que não envia links para solicitar a prova de vida nem pede senhas ou pagamentos para essa finalidade.",
+      "A situação pode ser consultada no Meu INSS ou pela Central 135."
+    ],
+    "why": "As orientações ajudam beneficiários e profissionais a verificar pendências e reconhecer tentativas de fraude.",
+    "category": "inss",
+    "source": "gov.br/inss",
+    "published": "2026-12-09",
+    "impact": 3,
+    "id": "22f1b70efb",
+    "collected": "2026-12-10",
+    "image": ""
+  },
+  {
+    "url": "https://www.gov.br/inss/pt-br/noticias/inss-inicia-teste-com-inteligencia-artificial-para-facilitar-uso-do-meu-inss",
+    "title": "INSS inicia teste com inteligência artificial para facilitar uso do Meu INSS",
+    "summary": "O INSS anunciou teste de inteligência artificial generativa na assistente virtual Helô para orientar usuários sobre benefícios e serviços.",
+    "bullets": [
+      "Os testes começam em 11 de dezembro com cerca de 70 mil usuários cadastrados na versão beta.",
+      "Será necessário atualizar o aplicativo para a versão beta mais recente.",
+      "A ferramenta terá caráter informativo e não analisará pedidos nem decidirá sobre concessões ou indeferimentos."
+    ],
+    "why": "O teste pode facilitar a orientação sobre serviços previdenciários, mas não substitui a análise dos requerimentos.",
+    "category": "inss",
+    "source": "gov.br/inss",
+    "published": "2026-12-09",
+    "impact": 2,
+    "id": "2797a3cf1f",
+    "collected": "2026-12-10",
+    "image": ""
+  },
+  {
+    "url": "https://www1.folha.uol.com.br/mercado/2026/12/pec-do-ajuste-fiscal-preve-que-inss-pode-deixar-de-pagar-atrasados-mesmo-apos-determinacao-da-justica-entenda.shtml",
+    "title": "PEC do ajuste fiscal prevê que INSS pode deixar de pagar atrasados mesmo após determinação da Justiça; entenda",
+    "summary": "Segundo a Folha, a PEC 26/2026 aprovada pelo Senado prevê reanálise administrativa quando documento ou fato determinante apresentado na Justiça não tiver sido submetido à administração. Na data da reportagem, o texto ainda aguardava votação na Câmara.",
+    "bullets": [
+      "A proposta prevê suspensão do processo para reanálise administrativa em até 60 dias nessa hipótese.",
+      "A reportagem aponta possível impacto sobre precatórios e requisições de pequeno valor e relata críticas do Instituto Brasileiro de Direito Previdenciário.",
+      "O Senado aprovou a proposta em 10 de dezembro; naquele momento, ela ainda dependia de tramitação na Câmara."
+    ],
+    "why": "A proposta abordava processos de benefícios e o recebimento de valores atrasados. A tramitação posterior está na notícia sobre a promulgação da emenda.",
+    "category": "legislacao",
+    "source": "Folha de S.Paulo",
+    "published": "2026-12-10",
+    "impact": 4,
+    "id": "6bcb2dae76",
+    "collected": "2026-12-10",
+    "image": ""
+  },
+  {
+    "url": "https://www.migalhas.com.br/depeso/469253/stf-e-o-calculo-da-aposentadoria-da-pessoa-com-deficiencia",
+    "title": "STF e o cálculo da aposentadoria da pessoa com deficiência",
+    "summary": "Artigo no Migalhas analisa o Tema 1.497 do STF, que discute os critérios de cálculo da aposentadoria da pessoa com deficiência após a reforma da Previdência.",
+    "bullets": [
+      "O RE 1.597.638 teve repercussão geral reconhecida em novembro de 2026.",
+      "A controvérsia envolve usar a média dos 80% maiores salários de contribuição ou a regra geral que considera 100% dos salários.",
+      "O STF ainda deverá julgar o mérito; o artigo apresenta a interpretação defendida por seu autor."
+    ],
+    "why": "A definição poderá orientar casos que discutem o valor desses benefícios, mas o resultado ainda não foi decidido.",
+    "category": "jurisprudencia",
+    "source": "Migalhas",
+    "published": "2026-12-09",
+    "impact": 3,
+    "id": "84379b0191",
+    "collected": "2026-12-10",
+    "image": ""
+  },
+  {
+    "id": "1cc3592bb9",
+    "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/mutirao-de-atendimentos-da-pericia-medica-federal-oferece-mais-de-7-mil-vagas-neste-fim-de-semana-12-e-13/",
+    "title": "Mutirão de atendimentos da Perícia Médica Federal oferece mais de 7 mil vagas neste fim de semana (12 e 13)",
+    "summary": "A Perícia Médica Federal realizará mutirão nos dias 12 e 13 de dezembro, com 7.522 vagas para perícias de benefícios por incapacidade e assistenciais.",
+    "bullets": [
+      "Os atendimentos abrangem 11 estados em quatro regiões e incluem perícias presenciais e conectadas.",
+      "Em dados extraídos em 10 de dezembro, 3.170 vagas estavam agendadas e 4.352 permaneciam disponíveis.",
+      "O agendamento deve ser feito pelo Meu INSS ou pela Central 135; a disponibilidade varia conforme a unidade."
+    ],
+    "why": "O mutirão oferece oportunidade de antecipar perícias, conforme a disponibilidade de cada localidade.",
+    "category": "inss",
+    "source": "Ministério da Previdência Social",
+    "published": "2026-12-10",
+    "collected": "2026-12-11",
+    "image": "",
+    "impact": 3
+  },
+  {
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos",
+    "title": "Congresso promulga emenda do ajuste, com gatilhos para corte de gastos",
+    "summary": "O Congresso promulgou a Emenda Constitucional 143, originada da PEC 26/2026, com medidas fiscais e programa permanente de combate a fraudes e pagamentos indevidos em benefícios.",
+    "bullets": [
+      "O Senado aprovou a proposta em 10 de dezembro e a Câmara concluiu a votação em 11 de dezembro.",
+      "A emenda prevê um programa permanente de combate a fraudes e pagamentos indevidos de benefícios sociais e previdenciários.",
+      "O texto cria mecanismos de revisão de precatórios antes de sua inclusão no orçamento da União."
+    ],
+    "why": "Atualiza a situação da PEC já acompanhada na edição anterior e exige atenção aos efeitos das novas regras sobre benefícios e precatórios.",
+    "category": "legislacao",
+    "source": "Agência Senado",
+    "published": "2026-12-11",
+    "impact": 4,
+    "id": "488aec7afe",
+    "collected": "2026-12-14",
+    "image": ""
+  },
+  {
+    "url": "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/11122026-primeira-secao-vai-definir-se-incide-contribuicao-previdenciaria-patronal-no-rateio-do-fundeb-e-do-fundef.aspx",
+    "title": "Primeira Seção vai definir se incide contribuição previdenciária patronal no rateio do Fundeb e do Fundef",
+    "summary": "O STJ vai definir se incide contribuição previdenciária patronal sobre valores pagos a profissionais da educação básica no rateio ordinário do Fundeb e do Fundef.",
+    "bullets": [
+      "A questão será examinada no REsp 2.270.423, Tema 1.487, sob relatoria da ministra Regina Helena Costa.",
+      "O tribunal determinou a suspensão nacional dos processos sobre o tema; a instrução e a análise de pedidos de tutela provisória podem prosseguir.",
+      "O mérito da controvérsia ainda será definido pelo STJ."
+    ],
+    "why": "A futura definição poderá orientar a incidência da contribuição patronal e processos sobre o mesmo assunto em todo o país.",
+    "category": "jurisprudencia",
+    "source": "STJ",
+    "published": "2026-12-11",
+    "impact": 3,
+    "id": "92ad582081",
+    "collected": "2026-12-14",
+    "image": ""
+  },
+  {
+    "url": "https://www.camara.leg.br/noticias/1328563-comissao-aprova-ampliacao-da-isencao-do-ir-para-aposentados-e-pensionistas-a-partir-dos-70-anos",
+    "title": "Comissão aprova ampliação da isenção do IR para aposentados e pensionistas a partir dos 70 anos",
+    "summary": "Comissão da Câmara aprovou projeto que amplia, conforme a idade, a parcela isenta de imposto de renda para aposentados e pensionistas a partir dos 70 anos.",
+    "bullets": [
+      "O PL 1819/2026 prevê acréscimos à parcela isenta a cada cinco anos a partir dos 70 anos.",
+      "A proposta contempla rendimentos de aposentadoria, pensão, reserva remunerada ou reforma, nas hipóteses descritas no texto.",
+      "O projeto ainda será analisado pelas comissões de Finanças e Tributação e de Constituição e Justiça; ainda não é lei."
+    ],
+    "why": "A proposta pode afetar a tributação de rendimentos de pessoas aposentadas e pensionistas, caso seja aprovada.",
+    "category": "legislacao",
+    "source": "Agência Câmara",
+    "published": "2026-12-11",
+    "impact": 3,
+    "id": "cdd686c7f4",
+    "collected": "2026-12-14",
+    "image": ""
+  },
+  {
+    "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/mps-prorroga-consulta-publica-sobre-nova-metodologia-do-ntep",
+    "title": "MPS prorroga consulta pública sobre nova metodologia do NTEP",
+    "summary": "O Ministério da Previdência prorrogou até 11 de janeiro de 2027 a consulta pública sobre a metodologia do Nexo Técnico Epidemiológico Previdenciário (NTEP).",
+    "bullets": [
+      "A participação ocorre pela plataforma Brasil Participativo.",
+      "O NTEP cruza dados de afastamentos para identificar possível associação entre doença ou lesão e atividade econômica do empregador.",
+      "O ministério busca atualizar a Lista C do Anexo II do Decreto nº 3.048/1999."
+    ],
+    "why": "A consulta permite apresentar contribuições sobre um instrumento usado na análise da relação entre adoecimento e trabalho.",
+    "category": "inss",
+    "source": "Ministério da Previdência Social",
+    "published": "2026-12-11",
+    "impact": 3,
+    "id": "c3959943be",
+    "collected": "2026-12-14",
+    "image": ""
+  },
+  {
+    "url": "https://www12.senado.leg.br/radio/1/noticia/2026/12/14/projeto-exclui-renda-de-cuidador-familiar-do-calculo-do-bpc",
+    "title": "Projeto exclui renda de cuidador familiar do cálculo do BPC",
+    "summary": "A Comissão de Direitos Humanos do Senado aprovou sugestão convertida em projeto de lei para excluir parte da renda de cuidador familiar no cálculo de acesso ao BPC.",
+    "bullets": [
+      "A proposta limita a exclusão da renda do trabalho a um salário mínimo.",
+      "O familiar deve exercer o cuidado de forma efetiva e frequente, segundo a Rádio Senado.",
+      "A sugestão SUG 26/2026 foi transformada em projeto de lei da comissão e ainda precisa tramitar."
+    ],
+    "why": "A medida poderá alterar a análise de renda familiar no BPC se for aprovada e entrar em vigor; ainda não é lei.",
+    "category": "legislacao",
+    "source": "Rádio Senado",
+    "published": "2026-12-14",
+    "impact": 3,
+    "id": "3ec521177d",
+    "collected": "2026-12-15",
+    "image": ""
+  },
+  {
+    "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/mutiroes-registram-mais-de-6-mil-atendimentos-nos-dias-12-e-13-de-dezembro",
+    "title": "Mutirões registram mais de 6 mil atendimentos nos dias 12 e 13 de dezembro",
+    "summary": "O Ministério da Previdência informou que os mutirões de 12 e 13 de dezembro realizaram mais de 6 mil atendimentos presenciais em parceria com o INSS.",
+    "bullets": [
+      "A mobilização ocorreu em 33 Agências da Previdência Social.",
+      "A ação envolveu a Perícia Médica Federal e o INSS.",
+      "O objetivo informado foi ampliar a oferta de serviços e dar andamento às demandas de avaliação médico-pericial."
+    ],
+    "why": "O balanço apresenta o resultado dos mutirões de perícia anunciados na edição anterior.",
+    "category": "inss",
+    "source": "Ministério da Previdência Social",
+    "published": "2026-12-14",
+    "impact": 2,
+    "id": "e8301a6d12",
+    "collected": "2026-12-15",
+    "image": ""
+  },
+  {
+    "url": "https://www.gov.br/inss/pt-br/noticias/reclamacoes-na-ouvidoria-do-inss-caem-32-entre-janeiro-e-setembro/",
+    "title": "Reclamações na Ouvidoria do INSS caem 32% entre janeiro e setembro",
+    "summary": "Segundo o INSS, as reclamações registradas em sua ouvidoria passaram de 39.686 em janeiro para 26.875 em setembro de 2026, queda de 32,3%.",
+    "bullets": [
+      "As queixas por demora na análise de requerimentos caíram de 14.482 para 2.882, conforme os dados divulgados.",
+      "As reclamações relacionadas ao BPC para pessoas com deficiência passaram de 3.942 em fevereiro para 401 em setembro.",
+      "A ouvidoria recebe manifestações pela plataforma Fala.BR."
+    ],
+    "why": "Os dados da ouvidoria oferecem um indicador de reclamações sobre os serviços; isoladamente, não medem toda a demanda ou a qualidade do atendimento.",
+    "category": "inss",
+    "source": "gov.br/inss",
+    "published": "2026-12-14",
+    "impact": 2,
+    "id": "541e790740",
+    "collected": "2026-12-15",
+    "image": ""
+  },
+  {
+    "id": "8aa5d7c6bd",
+    "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/previdencia-social-amplia-concessao-de-beneficios-em-48-e-reduz-tempo-medio-de-espera-para-21-dias",
+    "title": "Previdência Social amplia concessão de benefícios em 48% e reduz tempo médio de espera para 21 dias",
+    "summary": "Em balanço apresentado ao Conselho Nacional de Previdência Social, o Ministério informou crescimento de 48% na média mensal de concessões desde 2023 e tempo médio de decisão de 21 dias.",
+    "bullets": [
+      "O tempo médio para decidir pedidos era de 21 dias em 13 de dezembro, segundo o ministério.",
+      "A média mensal de concessões passou de 501 mil em 2023 para 741 mil entre janeiro e novembro de 2026.",
+      "O balanço informa ressarcimento de R$ 3,65 bilhões a 5,15 milhões de pessoas por descontos associativos indevidos."
+    ],
+    "why": "Os indicadores ajudam a acompanhar o atendimento e o ressarcimento de beneficiários; são dados do governo e a média não define o prazo de cada pedido.",
+    "category": "inss",
+    "source": "Ministério da Previdência Social",
+    "published": "2026-12-15",
+    "collected": "2026-12-16",
+    "image": "",
+    "impact": 3
+  },
+  {
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/12/16/aposentadoria-para-trabalhadora-rural-identificada-como-dona-de-casa-avanca",
+    "title": "Aposentadoria para trabalhadora rural identificada como dona de casa avança",
+    "summary": "A Comissão de Direitos Humanos do Senado aprovou projeto sobre a comprovação de atividade rural de mulheres para fins previdenciários.",
+    "bullets": [
+      "O PL 2.047/2023 prevê que registros como “do lar” não impeçam, por si só, o reconhecimento da condição de segurada especial.",
+      "O texto admite documentos da própria trabalhadora e, nas condições previstas, de familiares para comprovação.",
+      "O projeto segue para a Comissão de Assuntos Sociais e ainda não é lei."
+    ],
+    "why": "A proposta busca facilitar a comprovação do trabalho rural em pedidos de benefícios, incluindo aposentadoria.",
+    "category": "legislacao",
+    "source": "Agência Senado",
+    "impact": 4,
+    "id": "d932235365",
+    "published": "2026-12-16",
+    "collected": "2026-12-17",
+    "image": ""
+  },
+  {
+    "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/previdencia-social-tera-projeto-de-r-15-milhoes-para-desenvolvimento-de-solucoes-em-inteligencia-artificial",
+    "title": "Previdência Social terá projeto de R$ 15 milhões para desenvolvimento de soluções em inteligência artificial",
+    "summary": "O Ministério da Previdência e a Fundação CPQD desenvolverão o IAPREV para apoiar recursos administrativos e análise de dados de saúde e segurança do trabalho.",
+    "bullets": [
+      "O projeto prevê R$ 15 milhões do FNDCT, por meio da Finep, e duração de 24 meses.",
+      "Entre as ferramentas previstas estão apoio a minutas preliminares e análise de processos no Conselho de Recursos da Previdência Social.",
+      "O acordo veda decisões administrativas finais sem intervenção humana e prevê avaliações de segurança e privacidade."
+    ],
+    "why": "As ferramentas podem alterar o fluxo de análise dos recursos, mantendo a decisão final sob responsabilidade humana.",
+    "category": "inss",
+    "source": "Ministério da Previdência Social",
+    "impact": 3,
+    "id": "fd89f01c0d",
+    "published": "2026-12-16",
+    "collected": "2026-12-17",
+    "image": ""
+  },
+  {
+    "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/conselho-de-recursos-da-previdencia-social-bate-recorde-historico-e-analisa-quase-1-1-milhao-de-processos-em-2026",
+    "title": "Conselho de Recursos da Previdência Social bate recorde histórico e analisa quase 1,1 milhão de processos em 2026",
+    "summary": "Segundo o Ministério da Previdência, o CRPS analisou 1.098.725 recursos entre janeiro e novembro de 2026.",
+    "bullets": [
+      "O ministério informa que as pendências com mais de 180 dias passaram de 280.555 em 2024 para 31.545 em 2026.",
+      "O indicador de tempo de espera informado para 2026 foi de 155 dias, ante 365 dias em 2024.",
+      "A presidência do conselho projetou cerca de 1,2 milhão de análises até o fim do ano."
+    ],
+    "why": "O balanço permite acompanhar o andamento dos recursos administrativos; o tempo de cada processo varia conforme sua complexidade.",
+    "category": "inss",
+    "source": "Ministério da Previdência Social",
+    "impact": 3,
+    "id": "1cb8113c2e",
+    "published": "2026-12-16",
+    "collected": "2026-12-17",
+    "image": ""
+  },
+  {
+    "url": "https://www.oab.org.br/noticia/64986/oab-participa-de-reuniao-sobre-cumprimento-de-acordo-do-stf-para-concessao-de-beneficios-previdenciarios",
+    "title": "OAB participa de reunião sobre cumprimento de acordo do STF para concessão de benefícios previdenciários",
+    "summary": "A OAB relatou discussão sobre prazos, perícias e avaliações sociais no comitê que acompanha o acordo do STF sobre análise de benefícios pelo INSS.",
+    "bullets": [
+      "O acompanhamento envolve o Tema 1.066 do STF, relativo ao RE 1.171.152/SC.",
+      "A OAB apontou pendências antigas e dificuldades em benefícios por incapacidade e BPC.",
+      "Segundo a entidade, foram debatidos ajustes de relatórios e melhorias na apresentação de valores atrasados."
+    ],
+    "why": "A reunião evidencia gargalos que ainda afetam pedidos e o acompanhamento de prazos para benefícios.",
+    "category": "jurisprudencia",
+    "source": "OAB Nacional",
+    "impact": 3,
+    "id": "5524944c24",
+    "published": "2026-12-16",
+    "collected": "2026-12-17",
+    "image": ""
+  },
+  {
+    "url": "https://www.gov.br/inss/pt-br/assuntos/confira-o-funcionamento-das-agencias-do-inss-neste-fim-de-ano",
+    "title": "Confira o funcionamento das agências do INSS neste fim de ano",
+    "summary": "O INSS divulgou horários especiais de atendimento para o Natal e o Ano Novo, mantendo os serviços digitais do Meu INSS disponíveis.",
+    "bullets": [
+      "Não haverá atendimento presencial nas agências em 25 de dezembro e 1º de janeiro.",
+      "Nos dias 24 e 31 de dezembro, o expediente nas agências será reduzido até as 13h, segundo o INSS.",
+      "Nessas vésperas, a Central 135 terá atendimento humano das 7h às 18h; nos feriados haverá atendimento eletrônico."
+    ],
+    "why": "As informações ajudam a planejar atendimentos e evitar deslocamentos sem expediente.",
+    "category": "inss",
+    "source": "gov.br/inss",
+    "impact": 2,
+    "id": "9da4f46af3",
+    "published": "2026-12-16",
+    "collected": "2026-12-17",
+    "image": ""
+  },
+  {
+    "url": "https://www.lex.com.br/portaria-conjunta-inss-dirben-e-inss-crps-no-55-de-9-de-dezembro-de-2026/",
+    "title": "PORTARIA CONJUNTA INSS/DIRBEN e INSS/CRPS Nº 55, DE 9 DE DEZEMBRO DE 2026",
+    "summary": "A Portaria Conjunta nº 55 disciplina hipóteses excepcionais e procedimentos para dispensa do cumprimento de decisões recursais do Conselho de Recursos da Previdência Social.",
+    "bullets": [
+      "O texto foi publicado no Diário Oficial de 16 de dezembro, segundo a reprodução da Lex.",
+      "Em caso de benefício posterior incompatível, prevê comunicação ao interessado com comparativo de cálculos e prazo de 30 dias para opção.",
+      "A norma exige instrução e comunicação ao CRPS nas hipóteses especificadas e prevê situações em que a decisão deve ser cumprida."
+    ],
+    "why": "A norma orienta o tratamento de decisões de recursos e a comunicação com segurados em situações excepcionais.",
+    "category": "legislacao",
+    "source": "Lex Editora",
+    "impact": 4,
+    "id": "32e608563c",
+    "published": "2026-12-17",
+    "collected": "2026-12-18",
+    "image": ""
+  },
+  {
+    "url": "https://www.oab.org.br/noticia/64993/oab-amplia-acao-no-stf-contra-a-emenda-do-ajuste-fiscal-e-contesta-o-fim-do-foro-do-distrito-federal",
+    "title": "OAB amplia ação no STF contra a emenda do ajuste fiscal e contesta o fim do foro do Distrito Federal",
+    "summary": "A OAB aditou a ADI 8.074, que questiona a EC 143/2026, para contestar também a retirada do foro do Distrito Federal entre as opções em ações contra a União.",
+    "bullets": [
+      "A ação, ajuizada em 12 de dezembro, está sob relatoria do ministro André Mendonça.",
+      "O aditamento complementa os pedidos sobre precatórios e reitera a solicitação de análise cautelar dos dispositivos que afetam ações previdenciárias.",
+      "A entidade pede, entre outros pontos, a preservação da parte incontroversa de créditos caso seja mantido o incidente de conformidade."
+    ],
+    "why": "O andamento da ação pode afetar a tramitação de ações previdenciárias e o pagamento de precatórios; os pedidos ainda dependem de decisão judicial.",
+    "category": "jurisprudencia",
+    "source": "OAB Nacional",
+    "impact": 4,
+    "id": "c66d9bbde5",
+    "published": "2026-12-17",
+    "collected": "2026-12-18",
+    "image": ""
+  },
+  {
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/cdh-aprova-garantia-de-atendimento-presencial-a-idosos-em-servicos-essenciais",
+    "title": "CDH aprova garantia de atendimento presencial a idosos em serviços essenciais",
+    "summary": "Comissão do Senado aprovou projeto para assegurar atendimento presencial e suporte humano a pessoas idosas em serviços essenciais, inclusive previdência social.",
+    "bullets": [
+      "O PL 1.159/2026 prevê apoio ao uso de canais digitais e medidas de acessibilidade.",
+      "O texto assegura ao usuário a escolha entre atendimento presencial, digital ou com suporte humano, conforme a proposta.",
+      "A matéria segue para a Câmara se não houver recurso para votação no Plenário do Senado; ainda não é lei."
+    ],
+    "why": "A proposta pode ampliar a proteção de pessoas que encontram dificuldades para acessar serviços previdenciários digitais.",
+    "category": "legislacao",
+    "source": "Agência Senado",
+    "impact": 3,
+    "id": "4b6dc19a61",
+    "published": "2026-12-17",
+    "collected": "2026-12-18",
+    "image": ""
+  },
+  {
+    "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/operacao-combate-fraude-previdenciarias-no-rio-grande-do-norte",
+    "title": "Operação combate fraudes previdenciárias no Rio Grande do Norte",
+    "summary": "A Força-Tarefa Previdenciária e a Polícia Federal deflagraram a Operação Orange para investigar reativações irregulares de benefícios com uso indevido de credenciais do INSS.",
+    "bullets": [
+      "Foram cumpridos oito mandados de busca e apreensão no Rio Grande do Norte e em São Paulo, segundo o ministério.",
+      "O órgão informou bloqueios que impediram o saque de mais de R$ 1 milhão em valores gerados pelas reativações investigadas.",
+      "A Polícia Federal solicitou o sequestro de cerca de R$ 13 milhões em movimentações financeiras suspeitas."
+    ],
+    "why": "O caso mostra a investigação de possível fraude em benefícios e o uso indevido de credenciais, sem antecipar conclusões judiciais.",
+    "category": "inss",
+    "source": "Ministério da Previdência Social",
+    "impact": 2,
+    "id": "174871617a",
+    "published": "2026-12-17",
+    "collected": "2026-12-18",
+    "image": ""
+  },
+  {
+    "url": "https://www.gov.br/previdencia/pt-br/assuntos/rpps/gescon/informativo-gescon-dezembro-de-2026",
+    "title": "Informativo GESCON - Dezembro de 2026",
+    "summary": "O Ministério da Previdência publicou orientações técnicas sobre regimes próprios, incluindo paridade de aposentadorias e certidões de tempo de contribuição.",
+    "bullets": [
+      "A orientação sobre educação infantil trata dos reflexos de reestruturações de carreira nos proventos com paridade, observados critérios de enquadramento.",
+      "O informativo também aborda a análise de certidões antigas e a compensação financeira entre regimes.",
+      "Segundo uma das orientações, aposentadoria por incapacidade permanente no RPPS não torna o beneficiário ex-segurado para emissão de CTC."
+    ],
+    "why": "As orientações ajudam gestores e profissionais a avaliar revisão de proventos e contagem de tempo em regimes próprios.",
+    "category": "inss",
+    "source": "Ministério da Previdência Social",
+    "published": "2026-12-18",
+    "impact": 3,
+    "id": "62e9b5e817",
+    "collected": "2026-12-21",
+    "image": ""
+  },
+  {
+    "url": "https://riobonito.rj.gov.br/nova-noticia-elementor-17/",
+    "title": "Rio Bonito institui regime de previdência complementar para servidores municipais",
+    "summary": "Lei municipal cria regime de previdência complementar e prevê limite do RGPS para benefícios de servidores que ingressarem após a vigência do novo modelo.",
+    "bullets": [
+      "A Lei nº 2.885 foi publicada em 18 de dezembro, segundo a prefeitura.",
+      "Servidores anteriores poderão optar pela adesão, mediante manifestação expressa, no prazo previsto na lei.",
+      "A implementação depende da seleção de entidade administradora e de regulamentação dos procedimentos."
+    ],
+    "why": "A mudança afeta o planejamento previdenciário dos servidores municipais de Rio Bonito e depende da implementação do plano.",
+    "category": "legislacao",
+    "source": "Prefeitura de Rio Bonito",
+    "published": "2026-12-18",
+    "impact": 2,
+    "id": "c62659107b",
+    "collected": "2026-12-21",
+    "image": ""
+  },
+  {
+    "url": "https://economiareal.uol.com.br/noticia/economia/aposentados-acima-do-minimo-quanto-pode-ser-o-reajuste-de-2027-do-inss-2355",
+    "title": "Aposentados acima do mínimo: quanto pode ser o reajuste de 2027 do INSS",
+    "summary": "Reportagem apresenta cenários para o reajuste de benefícios acima do piso em 2027, ainda dependente do INPC de dezembro e da divulgação oficial.",
+    "bullets": [
+      "O INPC acumulado de janeiro a novembro era de 4,67%, segundo a reportagem.",
+      "As simulações apresentadas variam de 4,88% a 5,36%; não são percentuais definitivos.",
+      "O primeiro reajuste de benefícios iniciados ao longo de 2026 será proporcional, conforme tabela oficial a divulgar."
+    ],
+    "why": "Os cenários auxiliam o planejamento dos beneficiários, mas o valor definitivo depende de divulgação oficial.",
+    "category": "fiscal",
+    "source": "Economia Real / UOL",
+    "published": "2026-12-20",
+    "impact": 3,
+    "id": "0793cefdd8",
+    "collected": "2026-12-21",
+    "image": ""
+  }
 ]
