@@ -702,5 +702,59 @@
     "id": "0793cefdd8",
     "collected": "2026-12-21",
     "image": ""
+  },
+  {
+    "url": "https://www.cjf.jus.br/cjf/2026/12/cjf-libera-o-pagamento-de-rpvs-a-mais-de-303-mil-beneficiarios",
+    "title": "CJF libera R$ 2,8 bilhões para RPVs previdenciárias e assistenciais",
+    "summary": "O Conselho da Justiça Federal liberou limites aos tribunais para requisições de pequeno valor autuadas em novembro, incluindo R$ 2,8 bilhões em causas previdenciárias e assistenciais.",
+    "bullets": [
+      "A parcela previdenciária e assistencial corresponde a 133.976 processos e 187.211 beneficiários.",
+      "O lote total, incluindo outras matérias, soma R$ 3,36 bilhões para 303.572 beneficiários.",
+      "Os tribunais regionais federais fazem os depósitos conforme cronogramas próprios; a data de saque deve ser consultada no tribunal responsável."
+    ],
+    "why": "A liberação permite acompanhar o pagamento de valores reconhecidos judicialmente, mas não significa saque imediato.",
+    "category": "jurisprudencia",
+    "source": "Conselho da Justiça Federal",
+    "published": "2026-12-21",
+    "impact": 4,
+    "id": "d801a659ab",
+    "collected": "2026-12-22",
+    "image": ""
+  },
+  {
+    "url": "https://www.gov.br/inss/pt-br/noticias/comeca-nesta-terca-22-o-pagamento-de-beneficios-referentes-ao-mes-de-dezembro",
+    "title": "Começa nesta terça (22) o pagamento de benefícios referentes ao mês de dezembro",
+    "summary": "O INSS inicia em 22 de dezembro os pagamentos referentes à competência de dezembro de 2026, com calendário até 8 de janeiro de 2027.",
+    "bullets": [
+      "Para quem recebe até um salário mínimo, os pagamentos vão de 22 de dezembro a 8 de janeiro.",
+      "Para benefícios acima do mínimo, os depósitos ocorrerão de 4 a 8 de janeiro.",
+      "A data depende do número final do cartão de benefício, desconsiderado o dígito após o traço."
+    ],
+    "why": "O calendário ajuda beneficiários a identificar a data prevista e planejar as despesas de fim de ano.",
+    "category": "inss",
+    "source": "gov.br/inss",
+    "published": "2026-12-21",
+    "impact": 3,
+    "id": "858e39d472",
+    "collected": "2026-12-22",
+    "image": ""
+  },
+  {
+    "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/nota-de-esclarecimento-2013-e-falsa-a-informacao-de-que-o-inss-voltou-a-ter-fila",
+    "title": "Previdência divulga dados sobre pedidos em análise no INSS",
+    "summary": "Em nota, o Ministério da Previdência e o INSS contestam a informação de que a fila voltou a crescer e informam 1,18 milhão de requerimentos em análise em 13 de dezembro.",
+    "bullets": [
+      "Segundo a nota, 550 mil pedidos foram recebidos e 578 mil processos concluídos nos primeiros 13 dias de dezembro.",
+      "O tempo médio de decisão informado foi de 21 dias em dezembro, excluído o período de espera por documentos ou informações do cidadão.",
+      "O ministério distingue o fluxo regular de requerimentos da definição de fila usada na nota."
+    ],
+    "why": "A nota apresenta a posição e os indicadores do governo; a quantidade de pedidos em análise não equivale necessariamente à fila na definição usada pelo ministério.",
+    "category": "inss",
+    "source": "Ministério da Previdência Social",
+    "published": "2026-12-21",
+    "impact": 2,
+    "id": "16dd315a61",
+    "collected": "2026-12-22",
+    "image": ""
   }
 ]
