@@ -756,5 +756,23 @@
     "id": "16dd315a61",
     "collected": "2026-12-22",
     "image": ""
+  },
+  {
+    "id": "cb1c7bbaf8",
+    "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/mps-prorroga-consulta-publica-sobre-nova-metodologia-do-ntep-ate-fevereiro/",
+    "title": "MPS prorroga consulta pública sobre nova metodologia do NTEP até fevereiro",
+    "summary": "O Ministério da Previdência prorrogou até 11 de fevereiro de 2027 a consulta pública sobre a metodologia do Nexo Técnico Epidemiológico Previdenciário (NTEP).",
+    "bullets": [
+      "As contribuições podem ser enviadas pela plataforma Brasil Participativo.",
+      "O NTEP cruza dados sobre afastamentos para identificar possível associação entre doenças ou lesões e a atividade econômica do empregador.",
+      "O aprimoramento busca atualizar a Lista C do Anexo II do Decreto nº 3.048/1999."
+    ],
+    "why": "A extensão do prazo permite novas contribuições sobre um instrumento usado na análise da relação entre adoecimento e trabalho.",
+    "category": "inss",
+    "source": "Ministério da Previdência Social",
+    "published": "2026-12-22",
+    "collected": "2026-12-23",
+    "image": "",
+    "impact": 3
   }
 ]
