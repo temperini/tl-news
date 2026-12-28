@@ -1,6 +1,6 @@
 # Rotina diária — O Puro Suco do Direito Previdenciário 🍋
 
-Executada de segunda a sexta, 7h (Brasília). Objetivo: acrescentar as notícias novas mais relevantes em `data/items.json`, regenerar o site e publicar no `main`.
+Executada de segunda a sexta, 7h (Brasília). Objetivo: acrescentar as notícias novas mais relevantes em `data/items.json`, regenerar o site e enviar ao `main`.
 
 ## Passos
 1. `git pull --ff-only` na raiz do repo.
@@ -16,3 +16,4 @@ Executada de segunda a sexta, 7h (Brasília). Objetivo: acrescentar as notícias
 - Só fatos verificáveis na fonte; nada inventado.
 - Sem duplicar notícias; se não houver novidade relevante, não altere nada.
 - Hosts fora da allowlist do ambiente não são acessíveis.
+- O push não publica o site (`git.deploymentEnabled: false` no `vercel.json`; não remova). A publicação no Vercel é feita só quando o dono pedir; ao final, avise que a edição está pronta e ainda não publicada.
