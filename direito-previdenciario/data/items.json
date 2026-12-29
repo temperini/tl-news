@@ -829,5 +829,23 @@
     "collected": "2026-12-28",
     "image": "",
     "impact": 3
+  },
+  {
+    "id": "4b95493a71",
+    "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/ministerio-da-previdencia-social-lanca-balanco-da-gestao-2023-2026",
+    "title": "Ministério da Previdência Social lança balanço da gestão 2023-2026",
+    "summary": "O Ministério da Previdência publicou balanço de quatro anos com dados sobre atendimento, benefícios, combate a fraudes e acesso aos serviços.",
+    "bullets": [
+      "Segundo o ministério, a Perícia Conectada alcançou 928 unidades de atendimento em outubro de 2026.",
+      "O tempo médio de espera por perícia presencial passou de mais de 70 dias em agosto de 2023 para 17 dias em novembro de 2026, segundo o balanço.",
+      "O documento informa mais de 33 mil atendimentos em 125 municípios pelo programa INSS em Ação até dezembro de 2026."
+    ],
+    "why": "O balanço reúne indicadores oficiais para acompanhar o acesso aos serviços e a evolução do atendimento previdenciário.",
+    "category": "inss",
+    "source": "Ministério da Previdência Social",
+    "published": "2026-12-28",
+    "collected": "2026-12-29",
+    "image": "",
+    "impact": 2
   }
 ]
