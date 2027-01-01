@@ -847,5 +847,23 @@
     "collected": "2026-12-29",
     "image": "",
     "impact": 2
+  },
+  {
+    "id": "e5d64199c8",
+    "url": "https://www.gov.br/inss/pt-br/noticias/prazo-para-usar-cnh-e-titulo-de-eleitor-para-pedir-beneficios-do-inss-e-ampliado-ate-final-de-junho-de-2027",
+    "title": "INSS amplia prazo de transição para biometria e dispensa em benefícios específicos",
+    "summary": "O INSS informou a prorrogação de prazos de identificação biométrica para pedidos de benefícios e ampliou a lista de dispensas temporárias.",
+    "bullets": [
+      "Até 30 de junho de 2027, não será exigida biometria para pedir salário-maternidade, salário-paternidade, afastamento protetivo, benefícios por incapacidade e pensão por morte.",
+      "Segundo o INSS, registros biométricos da CNH e do título eleitoral feitos até 30 de junho de 2027 poderão ser usados durante o período de transição.",
+      "O INSS informa que não realiza coleta biométrica; ela é feita pelos órgãos de identificação responsáveis."
+    ],
+    "why": "A mudança altera os prazos para requerentes e amplia as dispensas temporárias, evitando orientação baseada na data anterior.",
+    "category": "inss",
+    "source": "gov.br/inss",
+    "published": "2026-12-31",
+    "collected": "2027-01-01",
+    "image": "",
+    "impact": 4
   }
 ]
